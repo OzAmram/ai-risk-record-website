@@ -1,0 +1,151 @@
+{
+ "window": "23 to 30 November 2026",
+ "run": "30 November 2026",
+ "method": "Three Opus subagents searched this period's news by theme (existential-risk statements; pause, slowdown, China and self-improving AI; bills, hearings and letters), 46 searches, then 3 follow-up searches by the assistant; none refused. Not a per-person search. All three kept quotes were confirmed by the assistant on directly downloaded copies of the pages.",
+ "searches": [
+  "senator AI existential risk November 2026",
+  "congressman superintelligence warning",
+  "lawmaker \"AI doomer\" OR \"doomerism\" Congress",
+  "AI \"loss of control\" senator Thanksgiving week 2026",
+  "\"artificial intelligence\" \"extinction\" congresswoman OR congressman November 24 2026",
+  "senator-elect AI dangers interview",
+  "AI safety Congress news \"November 25, 2026\" OR \"November 26, 2026\" OR \"November 24, 2026\"",
+  "representative-elect artificial superintelligence catastrophe",
+  "senator \"AI hype\" existential fears overblown late November 2026",
+  "Scott Wiener Congress AI \"loss of control\" interview December",
+  "Sanders AI \"humanity\" op-ed OR interview after Thanksgiving 2026",
+  "Hawley AI superintelligence \"kill\" warning Sunday show November 2026",
+  "lawmakers AI apocalypse warnings week of November 23 2026 news",
+  "\"Rep.\" AI \"threat to humanity\" town hall November 2026",
+  "senator AI pause superintelligence November 2026",
+  "\"AI pause\" congressman OR senator Thanksgiving week",
+  "superintelligence ban Congress lawmaker said November 2026",
+  "AI China talks pause frontier AI lawmaker \"November 2026\"",
+  "\"slow down\" AI development senator said",
+  "senator-elect AI pause interview superintelligence",
+  "Casar OR Ansari OR \"El-Sayed\" AI pause superintelligence November 25 2026",
+  "Hawley superintelligence ban recursive self-improvement November 2026",
+  "Khanna \"Human Control Over AI Act\"",
+  "lawmaker \"pause\" artificial intelligence op-ed November 27 2026",
+  "Speaker Mike Johnson AI pause superintelligence ban oppose",
+  "senator AI \"pause\" interview Sunday show November 23 OR November 30 2026",
+  "\"Super Intelligence Dialogue\" China senator OR congressman",
+  "Ossoff OR Peltola OR Lawrence AI pause superintelligence after election interview",
+  "Democrats new majority AI pause agenda January 2027 senator says",
+  "senator AI safety bill introduced November 2026",
+  "Schumer Van Hollen Democratic leader race AI safety",
+  "\"SAFE AI Act\" Congress",
+  "lawmakers letter AI companies superintelligence risk November 2026",
+  "Senate negotiators AI bill block model release Reuters",
+  "Kiley SAFE AI Act alignment research",
+  "\"AI Safety and Innovation Caucus\"",
+  "select committee on artificial intelligence proposal House Senate",
+  "lame duck Congress AI safety legislation Thanksgiving",
+  "senators urge AI catastrophic risk letter Thune Schumer lame duck December",
+  "Sanders Casar superintelligence ban bill cosponsors November",
+  "Van Hollen AI superintelligence leadership pitch senators",
+  "NDAA artificial intelligence safety provision FRONTIER Act Kill Switch Act conference",
+  "congressional hearing advanced AI risks announced December 2026",
+  "Whitesides Moran caucus AI safety briefing after launch",
+  "congressman press release artificial intelligence \"loss of control\" November 2026",
+  "Jeffries House Democrats new majority AI select committee plans January",
+  "Ossoff election night speech AI \"human extinction\" Nextgov November 2026",
+  "Whitesides \"30-day pause\" advanced AI voluntary call November 2026",
+  "Gottheimer Moran \"RSI Safety Act\" press release recursive self-improvement"
+ ],
+ "statements": [
+  {
+   "bioguide": "F000466",
+   "member": "Brian K. Fitzpatrick",
+   "chamber": "house",
+   "date": "2026-11-29",
+   "venue": "Interview on CBS's Face the Nation",
+   "quote": "There absolutely has to be guardrails. If not, we're going to end up in a very, very dangerous place, not just in America but in the world,",
+   "context": "Calling on Congress to act on AI and to work toward international guardrails that include China.",
+   "source_label": "CBS News, 29 November 2026",
+   "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/",
+   "read_at_source": true,
+   "level": "C",
+   "flags": [
+    "boundary"
+   ],
+   "reason": "Warns of a very dangerous place for the world without AI guardrails, in general terms; the only concrete harm he named in the interview was a cyberattack by autonomous bots."
+  },
+  {
+   "bioguide": "F000466",
+   "member": "Brian K. Fitzpatrick",
+   "chamber": "house",
+   "date": "2026-11-29",
+   "venue": "Interview on CBS's Face the Nation",
+   "quote": "you now have what the creators are calling a Frankenstein problem, that the product has gotten out ahead of the creators themselves.",
+   "context": "He went on to describe a cyberattack carried out by autonomous bots without human intervention, and said AI 'poses a global threat, not just a threat to the United States'.",
+   "source_label": "CBS News, 29 November 2026",
+   "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/",
+   "read_at_source": true,
+   "level": "C",
+   "flags": [
+    "boundary",
+    "relayed_warning"
+   ],
+   "reason": "Relays AI developers' warning that the technology has got ahead of its creators and calls it a global threat, without naming a catastrophic outcome."
+  },
+  {
+   "bioguide": "O000174",
+   "member": "Jon Ossoff",
+   "chamber": "senate",
+   "date": "2026-11-03",
+   "venue": "Election night victory speech, Atlanta (transcript)",
+   "quote": "Meanwhile, the titans of Silicon Valley dig bunkers for themselves and warn that the artificial intelligence they’re creating risks human extinction.",
+   "context": "One item in a list of national problems in his victory speech. Tech Policy Press quotes the same sentence from C-SPAN video.",
+   "source_label": "The Singju Post transcript; also quoted by Tech Policy Press",
+   "url": "https://singjupost.com/transcript-jon-ossoffs-victory-speech-after-u-s-senate-win/",
+   "read_at_source": true,
+   "level": "C",
+   "flags": [
+    "relayed_warning"
+   ],
+   "reason": "Relays AI developers' warning of human extinction without saying in this sentence that he agrees with it."
+  }
+ ],
+ "record_items": [
+  {
+   "bioguide": "G000583",
+   "member": "Josh Gottheimer",
+   "chamber": "house",
+   "item": "Introduced with Rep. Nathaniel Moran, in the week of 23 November 2026, a bill requiring the largest AI developers to report how much of their research is done by AI itself and whether humans keep meaningful oversight. The report says the bill would not ban autonomous AI research.",
+   "source_label": "The National News Desk (via KFOX), 25 November 2026",
+   "url": "https://kfoxtv.com/news/nation-world/lawmakers-push-for-more-oversight-as-ai-takes-bigger-role-in-developing-itself"
+  },
+  {
+   "bioguide": "M001224",
+   "member": "Nathaniel Moran",
+   "chamber": "house",
+   "item": "Introduced with Rep. Josh Gottheimer, in the week of 23 November 2026, a bill requiring the largest AI developers to report how much of their research is done by AI itself and whether humans keep meaningful oversight. The report says the bill would not ban autonomous AI research.",
+   "source_label": "The National News Desk (via KFOX), 25 November 2026",
+   "url": "https://kfoxtv.com/news/nation-world/lawmakers-push-for-more-oversight-as-ai-takes-bigger-role-in-developing-itself"
+  }
+ ],
+ "left_out": "Not opened (pages refused automatic download): Axios 25 Nov 2026 on Democrats demanding AI restrictions (reportedly quotes Sanders and Mark Kelly); The Hill on the Fitzpatrick interview; BizPac Review 24 Nov. Fitzpatrick's call for China to 'come to the table' is about guardrails, not pacing or pausing, so no China coordination position was set. Ossoff's sentence is from 3 November, before this window, but was not previously recorded.",
+ "notes": [
+  "Searches: 14, none refused. Thin week (Thanksgiving). Fetch tool caveat: the fetcher quotes through a summarizing model capped at about 125 characters per quote; the Fitzpatrick quote was returned identically on two separate fetches, but a human should spot-check it against the page. Unconfirmed leads: (1) Axios 25 Nov 2026 'The flashing red lights couldn't be brighter: Democrats demand new restrictions on AI' (https://www.axios.com/2026/11/25/democrats-ai-safety-restrictions-openai-anthropic-axios) reportedly quotes Sanders (pause) and Mark Kelly (comparing AI to nuclear weapons); page returned 403, not read, and the speaker of the headline quote is unknown. Pause content belongs to the pause/policy researcher. (2) The Hill version of the Fitzpatrick interview (https://thehill.com/homenews/house/6247415-gop-rep-calls-for-global-ai-guardrails) returned 403. (3) BizPac Review 24 Nov 2026 'Signs point toward AI safety crackdown from swamp' returned 403; search snippet mentioned Beyer and the SAFE AI Act (bills researcher). Out of window, not kept: Ossoff election-night remark on AI 'risks human extinction' (3 Nov, Nextgov 9 Nov); Scott Wiener (representative-elect) loss-of-control remarks in MIT Technology Review (9 Nov); AI Safety and Innovation Caucus launch by Whitesides, Moran (D-VA) and Beyer (19 Nov).",
+  [
+   "No searches were refused. 15 searches run. No statement on the four policies made or first reported 23-30 Nov 2026 was found with a non-X source that I could open and read.",
+   "Excluded (X-only source): Bernie Sanders X post dated 22 Nov 2026 ('PAUSE ADVANCED AI DEVELOPMENT BEFORE IT'S TOO LATE', pause + superintelligence ban + data center moratorium, cites Hinton 10-20% extinction estimate). Relayed by ANI on 23 Nov 2026 (aninews.in returned 403; read via syndicated copies https://www.newkerala.com/news/a/us-senator-bernie-sanders-renews-call-ai-development-473.htm and https://www.awazthevoice.in/business-news/us-senator-sanders-renews-demand-for-ai-development-freeze-71308.html). Both copies say the words come from his X post, so this belongs to the X collection; the post itself is dated 22 Nov, just before the window.",
+   "Out of window (checked dates): Walkinshaw on permanent dialogue with China (Nextgov, 6 Nov 2026); Ansari X post calling for pause and superintelligence ban (4 Nov); Sanders HuffPost Q&A (10 Sep); Sanders/Altman piece in The Hill (13 Oct, X post); El-Sayed 'AI Under Control' framework with recursive self-improvement ban (Politico via Yahoo, 13 Oct); Khanna Human Control Over AI Act announcement (CNBC via The Next Web, 29 Sep); Speaker Johnson rejecting a pause (mid-Sep); Trahan quotes in New Republic (9 Sep); McCormick CBS interview (Apr 2026).",
+   "Lead not confirmed: Crowell & Moring alert (17 Nov 2026) says Rep.-elect William Lawrence (D-MI-07) 'called for a pause on AI development' during his campaign, citing NBC News. I did not open the NBC source; worth checking for the roster if not already recorded.",
+   "Lead not confirmed: Rep. Sam Liccardo op-ed in The Hill, 'What Congress can do about AI safety — with China — now' (mentioned in ICAS bulletin of 7 Oct 2026; likely early October, out of window). Could bear on the China-coordination position.",
+   "Newsweek article on Amodei's five principles (no date shown on page) quotes only the Sanders bill text and the Lieu-Moran kill switch bill text; no new member statements."
+  ],
+  [
+   "No congressional action or member statement on advanced-AI safety dated 23-30 November 2026 was found in 17 searches. No search was refused or limited.",
+   "Out of window (too early), not kept: House AI Safety and Innovation Caucus launch by Beyer, Whitesides and Moran on 19 November 2026 (beyer.house.gov DocumentID=9311; therecord.media). Release reportedly mentions 'loss of control over advanced systems' but I did not open the release itself. Probably already in the previous week's sweep.",
+   "Out of window: Cantwell and Rounds letter to White House Super Intelligence Task Force chair on AI-enabled cyber threats, released 18 November 2026 (commerce.senate.gov). Quotes opened are about cyber threats only (misuse, would be C at most).",
+   "Out of window: PYMNTS 10 November 2026 lame-duck piece names FRONTIER Act (Obernolte, Trahan), AI Kill Switch Act (Lieu, Moran), Sanders-Casar ban bill; no member quotes.",
+   "Schumer v. Van Hollen leader race: vote reported set for 1 December; no source found linking AI safety to the race. Van Hollen's AI positions found were from September (China guardrails letter 23 September; X posts covered separately).",
+   "Select committee on AI: proposals by Lujan and Gallego (September 2026) and House Democrats Foster/Lieu (September) found; nothing new in window.",
+   "SAFE AI Act: Kiley's H.R. 6402 (December 2025); his recent advocacy found only via an X post relayed by LiveNOW from FOX, so not kept. Also a separate Senate 'SAFE AI Act of 2026' (Safeguarding Against Fabricated Exploitation) which is about deepfakes, out of scope.",
+   "Sanders-Casar Ban Artificial Superintelligence Act: no November cosponsor or committee news found.",
+   "Lead not confirmed: whether any FRONTIER Act or Kill Switch Act text was folded into the FY2027 NDAA conference text."
+  ]
+ ]
+}

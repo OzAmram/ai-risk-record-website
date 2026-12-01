@@ -25,6 +25,35 @@
         "cosigned_letter"
       ],
       "reason": "The statement is about AI and workers and competitiveness, which ruling 5 places at D; no catastrophic risk is acknowledged."
+    },
+    {
+      "date": "2026-11-29",
+      "venue": "Interview on CBS's Face the Nation",
+      "quote": "There absolutely has to be guardrails. If not, we're going to end up in a very, very dangerous place, not just in America but in the world,",
+      "context": "Calling on Congress to act on AI and to work toward international guardrails that include China.",
+      "source_label": "CBS News, 29 November 2026",
+      "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/",
+      "read_at_source": true,
+      "level": "C",
+      "flags": [
+        "boundary"
+      ],
+      "reason": "Warns of a very dangerous place for the world without AI guardrails, in general terms; the only concrete harm he named in the interview was a cyberattack by autonomous bots."
+    },
+    {
+      "date": "2026-11-29",
+      "venue": "Interview on CBS's Face the Nation",
+      "quote": "you now have what the creators are calling a Frankenstein problem, that the product has gotten out ahead of the creators themselves.",
+      "context": "He went on to describe a cyberattack carried out by autonomous bots without human intervention, and said AI 'poses a global threat, not just a threat to the United States'.",
+      "source_label": "CBS News, 29 November 2026",
+      "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/",
+      "read_at_source": true,
+      "level": "C",
+      "flags": [
+        "boundary",
+        "relayed_warning"
+      ],
+      "reason": "Relays AI developers' warning that the technology has got ahead of its creators and calls it a global threat, without naming a catastrophic outcome."
     }
   ],
   "positions": {
@@ -58,5 +87,5 @@
   ],
   "suggested_grade": "D",
   "grade_reason": "His only AI statement found is a 2026 joint statement with Senator Kelly about AI and workers, which does not acknowledge catastrophic risk. No A, B, C or F statement was found.",
-  "notes": "All 6 required web searches ran this time, plus one on the Ban Artificial Superintelligence Act (7 in total). None found a statement by Fitzpatrick on superintelligence, extinction or existential risk, a pause or slowdown, an agreement with China, or AI safety. Earlier attempt (searches refused) had checked his official press release list directly (fitzpatrick.house.gov/press-releases, pages 1 to 21 of 126, 15 Dec 2024 to 10 Nov 2026, titles only); only the 8 Apr 2026 AFL-CIO AI principles release mentions AI. I re-opened that release this time and confirmed the quoted sentence and the 8 April 2026 date. The quote is attributed jointly to Fitzpatrick and Kelly ('the lawmakers'), not to Fitzpatrick alone. The same release says the effort reflects his commitment to 'ensuring America leads the world in artificial intelligence with both strength and responsibility' (narrator wording, not his quote; left out). Ban Artificial Superintelligence Act (H.R. 10538): the fastdemocracy.com bill page (opened) lists 12 cosponsors, all Democrats; Fitzpatrick is not among them. congress.gov was not checked (returned 403 in the earlier attempt), so a later cosponsorship cannot be fully ruled out. Checked City & State PA, 14 Sep 2026, 'Pennsylvania politicians react to calls for an AI development slowdown': it does not mention Fitzpatrick. Other AI items found but outside the date range or not about catastrophic risk: 2024 Preparing Election Administrators for AI Act (co-introduced, May 2024); a legislative tracker lists him as co-sponsor of the CREATE AI Act of 2025 (H.R. 2381), not confirmed on an official page and not about catastrophic risk. Left out: the 16 Sep 2026 release on shielding ratepayers from data center costs (his quoted words do not mention AI; level D under ruling 5 anyway). No House letter about AI risk led by him was found (the many-signer August and September 2026 letters were not searched, per instructions). Hearing remarks, floor speeches and interviews were covered only as far as the web searches reached."
+  "notes": "All 6 required web searches ran this time, plus one on the Ban Artificial Superintelligence Act (7 in total). None found a statement by Fitzpatrick on superintelligence, extinction or existential risk, a pause or slowdown, an agreement with China, or AI safety. Earlier attempt (searches refused) had checked his official press release list directly (fitzpatrick.house.gov/press-releases, pages 1 to 21 of 126, 15 Dec 2024 to 10 Nov 2026, titles only); only the 8 Apr 2026 AFL-CIO AI principles release mentions AI. I re-opened that release this time and confirmed the quoted sentence and the 8 April 2026 date. The quote is attributed jointly to Fitzpatrick and Kelly ('the lawmakers'), not to Fitzpatrick alone. The same release says the effort reflects his commitment to 'ensuring America leads the world in artificial intelligence with both strength and responsibility' (narrator wording, not his quote; left out). Ban Artificial Superintelligence Act (H.R. 10538): the fastdemocracy.com bill page (opened) lists 12 cosponsors, all Democrats; Fitzpatrick is not among them. congress.gov was not checked (returned 403 in the earlier attempt), so a later cosponsorship cannot be fully ruled out. Checked City & State PA, 14 Sep 2026, 'Pennsylvania politicians react to calls for an AI development slowdown': it does not mention Fitzpatrick. Other AI items found but outside the date range or not about catastrophic risk: 2024 Preparing Election Administrators for AI Act (co-introduced, May 2024); a legislative tracker lists him as co-sponsor of the CREATE AI Act of 2025 (H.R. 2381), not confirmed on an official page and not about catastrophic risk. Left out: the 16 Sep 2026 release on shielding ratepayers from data center costs (his quoted words do not mention AI; level D under ruling 5 anyway). No House letter about AI risk led by him was found (the many-signer August and September 2026 letters were not searched, per instructions). Hearing remarks, floor speeches and interviews were covered only as far as the web searches reached. News sweep of 23 to 30 November 2026 (run 30 November 2026): 2 statements and 0 record items added."
 }
