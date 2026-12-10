@@ -1,5 +1,5 @@
 state,district,winner,party,status,sitting_bioguide,previous,background,source_label,source_url
-AK,0,,,uncalled,,,,Anchorage Daily News (Nov 9),https://www.adn.com/politics/2026/11/09/rep-begich-holds-large-lead-in-us-house-race-but-independent-bill-hill-sees-possible-path/
+AK,0,Nick Begich,Republican,called,B001323,,,"Associated Press, 19 Nov 2026",https://www.boston25news.com/news/national/republican-nick/ON7V7XCXZI5AJGEXTYLBQILASE/?outputType=amp
 AL,1,Jerry Carl,Republican,called,,"Held by Republican Barry Moore, who ran for the U.S. Senate instead of re-election.","Former U.S. representative for this district (2021-2025) and former Mobile County commissioner, returning after losing the 2024 primary to Moore.",Alabama Political Reporter,https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races
 AL,2,Shomari Figures,Democrat,called,F000481,,,Alabama Political Reporter,https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races
 AL,3,Mike Rogers,Republican,called,R000575,,,Alabama Political Reporter,https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races
@@ -210,7 +210,7 @@ MI,10,Christina Hines,Democrat,called,,"Republican Rep. John James held the seat
 MI,11,Jeremy Moss,Democrat,called,,Democratic Rep. Haley Stevens held the seat and left it to run for US Senate (she lost the Democratic primary).,Michigan state senator and Senate president pro tempore.,Bridge Michigan,https://bridgemi.com/?p=82751
 MI,12,Rashida Tlaib,Democrat,called,T000481,,,Bridge Michigan (lists Tlaib as re-elected),https://bridgemi.com/?p=82751
 MI,13,Donavan McKinney,Democrat,called,,Democratic Rep. Shri Thanedar held the seat and lost the August Democratic primary to McKinney.,Michigan state representative from Detroit since 2023.,Bridge Michigan,https://bridgemi.com/?p=82751
-MN,1,,,uncalled,,,,KTTC,https://www.kttc.com/2026/11/06/vote-spread-shifts-slightly-minnesotas-1st-district-race-ap-call-remains-pending/
+MN,1,Jake Johnson,Democrat,called,,"Defeated Republican Rep. Brad Finstad after a recount; the race was the last to be called, on 3 and 4 December 2026.",High school math teacher who ran for office for the first time.,"NBC News, 4 Dec 2026",https://www.nbcwashington.com/elections/democrat-wins-recount-minnesota-house-majority-260-seats/4191499/?amp=1
 MN,2,Matt Little,Democrat,called,,"Democrat Angie Craig held the seat and did not seek reelection, running for the U.S. Senate instead.",A former Minnesota state senator and former mayor of Lakeville.,MPR News,https://www.mprnews.org/story/2026/11/03/democrat-matt-little-wins-open-2nd-congressional-district-seat
 MN,3,Kelly Morrison,Democrat,called,M001234,,,FOX 9 Minnesota results,https://fox9.com/news/minnesota-2026-election-results-where-races-stand
 MN,4,Betty McCollum,Democrat,called,M001143,,,FOX 9 Minnesota results,https://fox9.com/news/minnesota-2026-election-results-where-races-stand

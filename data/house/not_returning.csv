@@ -1,5 +1,4 @@
 bioguide,member,party,state,district,note
-B001323,Nicholas J. Begich III,Republican,AK,0,this district's race is not yet called; may still be returning
 M001212,Barry Moore,Republican,AL,1,
 S001183,David Schweikert,Republican,AZ,1,
 B001302,Andy Biggs,Republican,AZ,5,
@@ -51,7 +50,7 @@ B001321,Tom Barrett,Republican,MI,7,
 J000307,John James,Republican,MI,10,
 S001215,Haley M. Stevens,Democrat,MI,11,
 T000488,Shri Thanedar,Democrat,MI,13,
-F000475,Brad Finstad,Republican,MN,1,this district's race is not yet called; may still be returning
+F000475,Brad Finstad,Republican,MN,1,
 C001119,Angie Craig,Democrat,MN,2,
 W000812,Ann Wagner,Republican,MO,2,
 G000546,Sam Graves,Republican,MO,6,
@@ -80,7 +79,6 @@ S001196,Elise M. Stefanik,Republican,NY,21,
 M001222,Max L. Miller,Republican,OH,7,
 T000463,Michael R. Turner,Republican,OH,10,
 C001126,Mike Carey,Republican,OH,15,
-H001082,Kevin Hern,Republican,OK,1,
 F000466,Brian K. Fitzpatrick,Republican,PA,1,
 E000296,Dwight Evans,Democrat,PA,3,
 M001230,Ryan Mackenzie,Republican,PA,7,

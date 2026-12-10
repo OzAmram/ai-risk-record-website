@@ -105,14 +105,14 @@
   {
    "state": "MN",
    "district": 1,
-   "winner": "",
-   "party": "",
-   "status": "uncalled",
+   "winner": "Jake Johnson",
+   "party": "Democrat",
+   "status": "called",
    "sitting_bioguide": "",
-   "previous": "",
-   "background": "",
-   "source_label": "KTTC",
-   "source_url": "https://www.kttc.com/2026/11/06/vote-spread-shifts-slightly-minnesotas-1st-district-race-ap-call-remains-pending/"
+   "previous": "Defeated Republican Rep. Brad Finstad after a recount; the race was the last to be called, on 3 and 4 December 2026.",
+   "background": "High school math teacher who ran for office for the first time.",
+   "source_label": "NBC News, 4 Dec 2026",
+   "source_url": "https://www.nbcwashington.com/elections/democrat-wins-recount-minnesota-house-majority-260-seats/4191499/?amp=1"
   },
   {
    "state": "MN",

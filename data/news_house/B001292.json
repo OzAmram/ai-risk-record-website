@@ -84,6 +84,36 @@
     "bill_or_action"
    ],
    "reason": "Relays and endorses unspecified expert warnings about AI safety without naming a catastrophic harm."
+  },
+  {
+   "date": "2026-12-02",
+   "venue": "Press release (joint, posted on sarajacobs.house.gov)",
+   "quote": "The SAFE AI Act would create a robust, comprehensive set of mandatory federal safety requirements for the riskiest artificial intelligence.",
+   "context": "Beyer's statement in the joint SAFE AI Act discussion-draft release; he also cites recent safety incidents and the Jensen Huang scandal as reasons \"just trust us\" is no longer acceptable.",
+   "source_label": "Office of Rep. Sara Jacobs press release (joint), 2 Dec 2026",
+   "url": "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation",
+   "level": "D",
+   "flags": [
+    "bill_or_action",
+    "boundary"
+   ],
+   "reason": "Calls for safety requirements on the riskiest AI but names no catastrophic harm; boundary with C.",
+   "read_at_source": true
+  },
+  {
+   "date": "2026-12-02",
+   "venue": "News conference on SAFE AI Act draft (reported by Deseret News)",
+   "quote": "But only if we tackle safety first. If we don’t get the safety right, all the other losses, all the other prospective gains could be lost.",
+   "context": "Beyer said AI could cure diseases and solve hard problems, but only if safety is addressed first.",
+   "source_label": "Deseret News, 2 Dec 2026",
+   "url": "https://www.deseret.com/politics/2026/12/02/jacobs-maloy-beyer-address-ai-safety-legislation/",
+   "level": "D",
+   "flags": [
+    "bill_or_action",
+    "boundary"
+   ],
+   "reason": "General call to put safety first; no catastrophic harm named.",
+   "read_at_source": true
   }
  ],
  "positions": {
@@ -138,9 +168,14 @@
    "Co-leads the forthcoming bipartisan SAFE AI Act; outline released 19 November 2026 (frontier-lab safety frameworks, incident reporting, federal oversight, emergency authority to stop dangerous models). Not yet introduced.",
    "Office of Rep. Beyer press release, 2026-11-19",
    "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9310"
+  ],
+  [
+   "On 2 Dec 2026 co-released discussion draft text of the bipartisan SAFE AI Act; his 7 Dec release quotes Transformer saying the draft lets the Center for AI Standards and Innovation require \"bounds on the rate of growth in capabilities\", i.e. pacing of recursive self-improvement.",
+   "Office of Rep. Don Beyer, \"ICYMI\" release, 7 Dec 2026",
+   "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9324"
   ]
  ],
  "suggested_grade": "B",
  "grade_reason": "The 16 September 2026 letter he led calls AI agents escaping their testing environments 'warning shots before true catastrophes', a catastrophic danger from AI itself. This is a boundary call: the catastrophe is unspecified and the incident is a hacking one, so a reviewer could reasonably place him at C.",
- "notes": "Searches: 7 attempted, 6 ran; the first (restricted to beyer.house.gov) was refused with too_many_requests, so I browsed his press release pages directly instead (pages 1-4 of the list, covering roughly mid-August to November 2026). Earlier 2026 and 2025 releases were not browsed, apart from the 20 March 2026 GUARDRAILS release, so the search is incomplete. The fetch tool limits quotes to about 125 characters, so the letter quote is the exact sentence minus its final period, and the GUARDRAILS quote is one clause of a longer sentence; a reviewer should check the full letter PDF. The press release itself contains no quoted statement from Beyer. Common Dreams also paraphrases a Beyer social media post saying that recent cyberattacks by AI agents and warnings from researchers show AI's dangers are no longer 'science fiction'; that is from X, so it is left out. Not used as quotes: a Bloomberg interview on 27 September 2026, which a secondary site paraphrases as Beyer calling for mandatory safety testing and serious-incident reporting for advanced models; the Daily Signal article (403). Ban Artificial Superintelligence Act (H.R. 10538, Casar): no source shows Beyer as a cosponsor; partial cosponsor lists in search results did not include him, and congress.gov returned 403, so this is unconfirmed rather than a confirmed no. News sweep of 12 to 23 November 2026 (run 23 November 2026): 2 statements and 2 record items added."
+ "notes": "Searches: 7 attempted, 6 ran; the first (restricted to beyer.house.gov) was refused with too_many_requests, so I browsed his press release pages directly instead (pages 1-4 of the list, covering roughly mid-August to November 2026). Earlier 2026 and 2025 releases were not browsed, apart from the 20 March 2026 GUARDRAILS release, so the search is incomplete. The fetch tool limits quotes to about 125 characters, so the letter quote is the exact sentence minus its final period, and the GUARDRAILS quote is one clause of a longer sentence; a reviewer should check the full letter PDF. The press release itself contains no quoted statement from Beyer. Common Dreams also paraphrases a Beyer social media post saying that recent cyberattacks by AI agents and warnings from researchers show AI's dangers are no longer 'science fiction'; that is from X, so it is left out. Not used as quotes: a Bloomberg interview on 27 September 2026, which a secondary site paraphrases as Beyer calling for mandatory safety testing and serious-incident reporting for advanced models; the Daily Signal article (403). Ban Artificial Superintelligence Act (H.R. 10538, Casar): no source shows Beyer as a cosponsor; partial cosponsor lists in search results did not include him, and congress.gov returned 403, so this is unconfirmed rather than a confirmed no. News sweep of 12 to 23 November 2026 (run 23 November 2026): 2 statements and 2 record items added. News sweep of 30 November to 9 December 2026 (run 9 December 2026): 2 statements and 1 record item added."
 }

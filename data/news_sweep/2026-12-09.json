@@ -1,0 +1,219 @@
+{
+ "window": "30 November to 9 December 2026",
+ "run": "9 December 2026",
+ "method": "Two Opus subagents searched news for the Senate and the House, starting from leads taken from the week's X posts (35 searches), and a third checked election results and roster changes (15 searches); none refused. Not a per-person search. Every kept quote was matched by script against a downloaded copy of its page by the subagent and again by the assistant.",
+ "searches": [
+  "Slotkin \"immediate pause\" frontier AI data centers chips China December 2026",
+  "Sanders Senate floor speech AI \"national emergency\" superintelligence ban December 2026",
+  "Hickenlooper Jensen Huang testimony \"recursive self-improvement\" statement",
+  "sanders.senate.gov floor remarks artificial intelligence national emergency December 2 2026",
+  "TIME Slotkin interview pause advanced AI recursive self-improvement",
+  "Hickenlooper statement \"cannot sit around and wait for catastrophe\" AI",
+  "Senate Democrats elect leader Schumer Van Hollen vote result December 1 2026",
+  "Hickenlooper Huang hearing ban recursive self-improvement December 2026 senator statement",
+  "Axios \"Democrats demand new restrictions on AI\" Sanders Kelly",
+  "senator AI \"loss of control\" OR superintelligence OR extinction December 2026",
+  "senator AI doomers hype \"fearmongering\" December 2026",
+  "senator China talks AI pause agreement Xi December 2026",
+  "Hawley OR Blumenthal OR Cruz AI risk statement week of December 7 2026",
+  "\"Sanders\" \"national emergency\" AI reaction senator Republican responds December 2026",
+  "senator interview AI \"pause\" OR \"slow down\" frontier models December 8 2026",
+  "Schumer AI agenda majority leader 2027 superintelligence safety December 2026",
+  "Senate hearing December 2026 frontier AI safety senators warn",
+  "Beyer Jacobs Maloy SAFE AI Act discussion draft",
+  "Scott Wiener Manny Rutinel frontier AI slow down compute cap legislation",
+  "Scalise \"banning superintelligence\" Sanders",
+  "beyer.house.gov SAFE AI Act discussion draft December 2026 press release",
+  "Wiener Rutinel \"sleepwalking into a catastrophe\" AI",
+  "Rutinel Wiener representatives-elect bill slow frontier AI development December 2026",
+  "Jensen Huang House hearing testimony lawmakers superintelligence loss of control December 2026",
+  "Scalise superintelligence ban \"worst ideas\"",
+  "Liccardo AI safety \"faster than safety\" proposal December 2026",
+  "Rep. Sam Liccardo AI safety op-ed \"capabilities\" December 2026",
+  "Fitzpatrick global AI guardrails The Hill",
+  "Face the Nation transcript November 29 2026 Fitzpatrick AI guardrails",
+  "Gottheimer Moran \"RSI Safety Act\" recursive self-improvement",
+  "Lieu Moran \"Kill Switch Act\" AI",
+  "Manny Rutinel AI compute cap statement Colorado congressman-elect",
+  "House Republican congressman AI \"doomer\" OR \"doomerism\" OR \"fearmongering\" superintelligence December 2026",
+  "congressman AI \"loss of control\" OR \"extinction\" OR \"superintelligence\" statement week of December 7 2026",
+  "Speaker Johnson AI warnings \"hoax\" alarmism catastrophic",
+  "Alaska Senate Peltola Sullivan certified results",
+  "Begich Alaska House race called",
+  "Senate Democratic leader election Schumer Van Hollen result",
+  "Mississippi Senate Scott Colom certified results December 2026",
+  "Alaska Senate election contest lawsuit filed deadline Peltola November 28",
+  "Hyde-Smith concede Colom certification Mississippi Senate",
+  "Mississippi 2026 general election certified results Secretary of State Watson certifies",
+  "last uncalled House race 2026 called recount December",
+  "Tennessee congressional district race called uncalled November 2026 winner",
+  "governor appoints Senate vacancy December 2026 Minnesota Tennessee senator appointed",
+  "congressman resigns OR dies December 2026 House vacancy",
+  "Klobuchar Blackburn Senate seat appointment successor governor-elect",
+  "Abdul El-Sayed AI \"existential threat\" December 2026",
+  "El-Sayed \"AI Under Control\" plan senator-elect",
+  "Senator-elect Abdul El-Sayed artificial intelligence says"
+ ],
+ "statements": [
+  {
+   "bioguide": "J000305",
+   "member": "Sara Jacobs",
+   "date": "2026-12-02",
+   "venue": "Press release (sarajacobs.house.gov)",
+   "quote": "The American people, especially young people, are terrified about the doomsday scenarios of AI. That’s why Congress needs to stop abdicating our responsibility and put strong, enforceable guardrails on the companies building the most powerful AI.",
+   "context": "Joint press release with Reps. Maloy and Beyer releasing discussion draft text of the bipartisan SAFE AI Act, which sets safety requirements for frontier AI developers.",
+   "source_label": "Office of Rep. Sara Jacobs press release, 2 Dec 2026",
+   "url": "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation",
+   "level": "C",
+   "flags": [
+    "bill_or_action",
+    "boundary"
+   ],
+   "reason": "Refers to \"doomsday scenarios of AI\" as the public's fear and calls for guardrails on the most powerful AI, but does not state catastrophic risk as her own view; C, could be read higher.",
+   "chamber": "house",
+   "read_at_source": true
+  },
+  {
+   "bioguide": "J000305",
+   "member": "Sara Jacobs",
+   "date": "2026-12-02",
+   "venue": "News conference on SAFE AI Act draft (reported by Deseret News)",
+   "quote": "the most serious risks posed by the most capable AI systems.",
+   "context": "Jacobs describing the focus of the SAFE AI Act at the discussion-draft release; the article gives this as a partial quote.",
+   "source_label": "Deseret News, 2 Dec 2026",
+   "url": "https://www.deseret.com/politics/2026/12/02/jacobs-maloy-beyer-address-ai-safety-legislation/",
+   "level": "C",
+   "flags": [
+    "bill_or_action"
+   ],
+   "reason": "Acknowledges serious risks from the most capable AI in general terms, without naming a catastrophic harm.",
+   "chamber": "house",
+   "read_at_source": true
+  },
+  {
+   "bioguide": "B001292",
+   "member": "Donald S. Beyer, Jr.",
+   "date": "2026-12-02",
+   "venue": "Press release (joint, posted on sarajacobs.house.gov)",
+   "quote": "The SAFE AI Act would create a robust, comprehensive set of mandatory federal safety requirements for the riskiest artificial intelligence.",
+   "context": "Beyer's statement in the joint SAFE AI Act discussion-draft release; he also cites recent safety incidents and the Jensen Huang scandal as reasons \"just trust us\" is no longer acceptable.",
+   "source_label": "Office of Rep. Sara Jacobs press release (joint), 2 Dec 2026",
+   "url": "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation",
+   "level": "D",
+   "flags": [
+    "bill_or_action",
+    "boundary"
+   ],
+   "reason": "Calls for safety requirements on the riskiest AI but names no catastrophic harm; boundary with C.",
+   "chamber": "house",
+   "read_at_source": true
+  },
+  {
+   "bioguide": "B001292",
+   "member": "Donald S. Beyer, Jr.",
+   "date": "2026-12-02",
+   "venue": "News conference on SAFE AI Act draft (reported by Deseret News)",
+   "quote": "But only if we tackle safety first. If we don’t get the safety right, all the other losses, all the other prospective gains could be lost.",
+   "context": "Beyer said AI could cure diseases and solve hard problems, but only if safety is addressed first.",
+   "source_label": "Deseret News, 2 Dec 2026",
+   "url": "https://www.deseret.com/politics/2026/12/02/jacobs-maloy-beyer-address-ai-safety-legislation/",
+   "level": "D",
+   "flags": [
+    "bill_or_action",
+    "boundary"
+   ],
+   "reason": "General call to put safety first; no catastrophic harm named.",
+   "chamber": "house",
+   "read_at_source": true
+  },
+  {
+   "bioguide": "M001228",
+   "member": "Celeste Maloy",
+   "date": "2026-12-02",
+   "venue": "Press release (joint, posted on sarajacobs.house.gov)",
+   "quote": "If Americans are going to trust AI and the companies building it, they need to know what those companies are doing to keep people safe.",
+   "context": "Maloy's statement in the joint SAFE AI Act discussion-draft release, stressing published safety plans, outside verification and a federal baseline that leaves states room.",
+   "source_label": "Office of Rep. Sara Jacobs press release (joint), 2 Dec 2026",
+   "url": "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation",
+   "level": "D",
+   "flags": [
+    "bill_or_action"
+   ],
+   "reason": "About trust and transparency in AI safety practices; no catastrophic risk acknowledged.",
+   "chamber": "house",
+   "read_at_source": true
+  },
+  {
+   "bioguide": "ELECT-CA-11-WIENER",
+   "member": "Scott Wiener",
+   "date": "2026-12-01",
+   "venue": "POLITICO by Decoded Summit, San Francisco (on stage)",
+   "quote": "We have to avoid sleepwalking into a catastrophe,",
+   "context": "Wiener announced he is working with Rep.-elect Manny Rutinel on federal legislation \"to slow down dramatically the development of powerful AI\", including caps on compute used for certain research and training, mandated disclosures and outside audits.",
+   "source_label": "POLITICO via Yahoo News, 2 Dec 2026 (01:48 UTC)",
+   "url": "https://www.yahoo.com/news/politics/articles/wiener-warns-against-sleepwalking-catastrophe-014804236.html",
+   "level": "B",
+   "flags": [
+    "bill_or_action"
+   ],
+   "reason": "Warns of catastrophe from powerful AI, not limited to misuse, without extinction framing.",
+   "chamber": "house",
+   "read_at_source": true
+  }
+ ],
+ "record_items": [
+  {
+   "bioguide": "H000273",
+   "member": "John Hickenlooper",
+   "chamber": "senate",
+   "item": "On 3 Dec 2026 Hickenlooper issued a video and release urging Congress to pass AI guardrails immediately, including examining a ban on recursive self-improvement.",
+   "source_label": "Hickenlooper Senate office press release, 3 Dec 2026",
+   "url": "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-congress-cant-wait-on-ai-safety-as-nvidia-ceo-faces-senate/"
+  },
+  {
+   "bioguide": "J000305",
+   "member": "Sara Jacobs",
+   "chamber": "house",
+   "item": "On 2 Dec 2026 released discussion draft text of the bipartisan SAFE AI Act (frontier AI safety frameworks, government-overseen independent evaluations, enforcement) with Reps. Maloy and Beyer.",
+   "source_label": "Office of Rep. Sara Jacobs press release, 2 Dec 2026",
+   "url": "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation"
+  },
+  {
+   "bioguide": "M001228",
+   "member": "Celeste Maloy",
+   "chamber": "house",
+   "item": "On 2 Dec 2026 co-released discussion draft text of the bipartisan SAFE AI Act with Reps. Jacobs and Beyer.",
+   "source_label": "Office of Rep. Sara Jacobs press release, 2 Dec 2026",
+   "url": "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation"
+  },
+  {
+   "bioguide": "B001292",
+   "member": "Donald S. Beyer, Jr.",
+   "chamber": "house",
+   "item": "On 2 Dec 2026 co-released discussion draft text of the bipartisan SAFE AI Act; his 7 Dec release quotes Transformer saying the draft lets the Center for AI Standards and Innovation require \"bounds on the rate of growth in capabilities\", i.e. pacing of recursive self-improvement.",
+   "source_label": "Office of Rep. Don Beyer, \"ICYMI\" release, 7 Dec 2026",
+   "url": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9324"
+  },
+  {
+   "bioguide": "ELECT-CA-11-WIENER",
+   "member": "Scott Wiener",
+   "chamber": "house",
+   "item": "On 1 Dec 2026 announced he is drafting, with Rep.-elect Rutinel, federal legislation to cap compute for certain frontier AI research and training; by 7 Dec had pledged to cosponsor the SAFE AI Act (per Beyer's office).",
+   "source_label": "POLITICO via Yahoo News, 2 Dec 2026; Office of Rep. Don Beyer, 7 Dec 2026",
+   "url": "https://www.yahoo.com/news/politics/articles/wiener-warns-against-sleepwalking-catastrophe-014804236.html"
+  },
+  {
+   "bioguide": "ELECT-CO-08-RUTINEL",
+   "member": "Manny Rutinel",
+   "chamber": "house",
+   "item": "As of 1-4 Dec 2026 co-drafting with Rep.-elect Wiener a federal bill capping compute for certain frontier AI research and training (reported by POLITICO and IAPP); by 7 Dec had pledged to cosponsor the SAFE AI Act (per Beyer's office).",
+   "source_label": "Office of Rep. Don Beyer, \"ICYMI\" release, 7 Dec 2026; IAPP, 4 Dec 2026",
+   "url": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9324"
+  }
+ ],
+ "left_out": "Sanders's two statements (1 and 2 December) and Slotkin's 7 December AI plan were added by hand to their hand-written records in xrisk-record.html. Left out: a second Fitzpatrick quote from the 29 November interview (already recorded); Hickenlooper's 3 December release lists 'Examine a ban on Recursive Self Improvement' in his office's words, not his, so it is a record item only; Scalise's and Liccardo's remarks were found only on X. Not opened: Axios 25 November, Courthouse News, Northeast Times.",
+ "notes": [
+  "Method: pages were downloaded with curl and paragraph text extracted with a script; all kept quotes were matched against that raw text, not against the WebFetch summariser (which shortened quotes and was not used for any kept quote).\nSanders 2 Dec: quote is from the office's 'as prepared for delivery' text. Delivered wording differs slightly: Fortune (2 Dec) and TechRadar quote matching lines; TechRadar has 'we should act now' where prepared text has 'act NOW'. AP (via CP24, 4 Dec) also quotes 'It is insane to continue building a rapidly expanding technology that many of the most knowledgeable people in the world say we cannot control — and that could lead to disastrous consequences,'.\nSlotkin: TIME exclusive read only via a full repost on dnyuz.com (https://dnyuz.com/?p=355068), not on time.com. TIME quotes are milder (e.g. 'The AI companies themselves are speaking publicly to the American people about their concern about their own models'); TIME paraphrases her as saying Congress must consider limits on uses that 'could pose catastrophic risks' (not in quotation marks, so not used). TIME also reports she wants 'international agreements to prevent catastrophic uses of AI, including the development or deployment of weapons of mass destruction' (paraphrase; misuse, would be C/D, and not China pacing talks). Michigan Public (7 Dec) quotes only consumer-protection, tax and liability lines (D).\nHickenlooper: the phrase 'Congress cannot sit around and wait for catastrophe to strike' was NOT found in any non-X source. The 'serious consideration of a ban on recursive self-improvement' wording appears only in his X post as reproduced by Colorado Pols (3 Dec), so not used. KDVR/Yahoo (3 Dec) reproduces the same policy list. His directly quoted words in non-X sources are about chips and China (D).\nHuang hearing (Senate Banking, 3 Dec, Tech Policy Press transcript, auto-generated): grepped full text for superintelligence, extinction, catastrophe, control, doom, existential, self-improvement, pause, safety. No senator spoke of catastrophic risk from AI itself. Hagerty cited polls on distrust of 'superintelligence organizations' (poll report, D). Moreno: 'existential competition with China' (competition, D). Warren's post-hearing quote to AP is about regulating Nvidia (D). No dismissals found.\nLeadership election: Schumer re-elected Democratic leader 1 Dec 2026, reported 38-12 on a secret ballot (AP via OPB). Van Hollen's statement (vanhollen.senate.gov, 1 Dec) does not mention AI. OPB says Van Hollen 'backed other senators' calls for comprehensive AI legislation next year' (no AI-risk words). TIME says Van Hollen endorsed a joint committee idea. Nothing found from Schumer on AI safety in the window.\nAxios 25 Nov ('Democrats sound alarm on AI, call for action after Axios reporting'): returned HTTP 403, not read; also falls before the 30 Nov window. Quotes from Sanders, Kelly, Schatz, Van Hollen there remain unconfirmed.\nOpen searches found no other senator statement in the window on extinction, loss of control, pause, China pacing talks or self-improving AI, and no senator dismissals. Items surfaced but outside the window: Blumenthal 'on the verge of losing control' (CNBC via IBTimes, 17 Sep 2026); McCormick/Fetterman Free Press op-ed (1 Oct 2026); Fox on GOP senators calling a Gates warning 'fearmongering' (5 Oct 2026); Van Hollen-led China AI letter (23 Sep 2026). The Cato critique of Sanders (3 Dec) is not by a senator.\n17 web searches run; none refused or limited.",
+  "Method: pages were downloaded with curl and paragraph text extracted; every kept quote was checked by script to appear verbatim in the downloaded page (read_at_source true). WebFetch was used only for first looks, and it summarises, so no quote relies on it. Wiener: the lead's wording 'We must slow down advanced AI development' was not found in any non-X source; POLITICO's wording is 'to slow down dramatically the development of powerful AI' (a partial quote) and the 'sleepwalking' line, said 1 Dec. Rutinel: no direct quote of his own on catastrophic risk or the compute cap found. A Sentinel Colorado Q&A (30 Nov 2026, https://sentinelcolorado.com/metro/local-politics/qa-incoming-rep-manny-rutinel-sets-sights-on-ai-guardrails-and-medicaid/) has him calling for whistleblower protections, liability reform and pre-release safety testing; that would be level D and was left out of statements. Scalise: no non-X source found; the only page carrying his 2 Dec quote was a NewsBreak aggregator relaying the X post (not opened). Unconfirmed. Liccardo: no non-X source found for the 1 Dec 'AI capabilities are advancing faster than safety' remark; his press releases and in-the-news pages for 2-8 Dec are about data centers, Pelosi, and other topics. Unconfirmed. Jensen Huang hearings: coverage (AP via Florida Politics 5 Dec; CBS/NPR/The Hill) is about the China spy affair and chip diversion; no House member quote on catastrophic risk found. The House Intelligence hearing is closed and scheduled for 10 Dec. Nextgov (4 Dec) quotes an unnamed 'one of the measure's backers' (Beyer, Jacobs or Maloy) saying the framework helps Congress 'best get our hands around the loss of control with artificial intelligence'; left out because the speaker is not named. Nextgov also says Beyer called the FRONTIER Act 'a good first step' in maintaining human control over AI, but 'human control' is the reporter's paraphrase. Fitzpatrick: kept although said 29 Nov, one day before the window, because the lead asked for it; reporting ran 29-30 Nov. The Hill article itself was not opened; the CBS transcript was used instead. He calls for China to join global guardrails, but not on pacing, so intl position left null. Out of window and left out: RSI Safety Act (Gottheimer/Moran, introduced 24 Nov 2026); AI Kill Switch Act (Lieu/Moran, July 2026); Speaker Johnson 'hoax' remarks (Sept 2026). Sanders' 2 Dec floor speech is Senate, not House. 18 searches run, none refused. Courthouse News and Northeast Times blocked automated fetches (403)."
+ ]
+}

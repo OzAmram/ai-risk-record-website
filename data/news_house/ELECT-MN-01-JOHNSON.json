@@ -1,0 +1,38 @@
+{
+  "bioguide": "ELECT-MN-01-JOHNSON",
+  "member": "Jake Johnson",
+  "searches": [
+    "Jake Johnson Minnesota 1st district congress artificial intelligence",
+    "\"Jake Johnson\" Rochester teacher congress campaign website",
+    "\"Jake Johnson\" Finstad AI superintelligence OR \"artificial general intelligence\"",
+    "\"Jake Johnson\" Minnesota AI extinction OR \"existential risk\"",
+    "\"Jake Johnson\" Minnesota AI pause OR moratorium OR \"data center\"",
+    "\"Jake Johnson\" congress China AI agreement OR treaty",
+    "\"Jake Johnson\" \"AI safety\"",
+    "artificial intelligence site:jakejohnsonforcongress.com"
+  ],
+  "statements": [
+    {
+      "date": "2026-08-17",
+      "venue": "Campaign town hall, New Ulm Community Center",
+      "quote": "We need a Congress that recognize to make sure the benefits of AI are economic benefits to southern Minnesota while protecting against the potential harm,",
+      "context": "Answering town hall questions about uses of AI and the data centers needed to run it.",
+      "source_label": "The Journal (New Ulm), 19 August 2026",
+      "url": "https://www.nujournal.com/news/local-news/2026/08/19/democracy-is-the-work-of-talking-together/",
+      "read_at_source": true,
+      "level": "D",
+      "flags": [],
+      "reason": "Mentions unspecified 'potential harm' from AI alongside economic benefits and tech billionaires, but no catastrophic risk."
+    }
+  ],
+  "positions": {
+    "slowdown": {"value": "none", "note": "He calls for a moratorium on data center construction, but his stated reasons are electricity and water costs, farmland, local jobs, profits staying local and an end to nondisclosure agreements, not risks from AI itself, so under the rubric this is 'none'.", "sources": [["Jake Johnson for Congress, plan to stop data center exploitation", "https://www.jakejohnsonforcongress.com/plan-to-stop-data-center-exploitation"], ["Jake Johnson for Congress press release, 19 August 2026", "https://www.jakejohnsonforcongress.com/news/jake-johnson-releases-plan-calling-for-data-center-moratorium"]]},
+    "pause": {"value": "none", "note": "No statement found on pausing frontier AI development.", "sources": []},
+    "intl": {"value": "none", "note": "No statement found.", "sources": []},
+    "rsi": {"value": "none", "note": "No statement found.", "sources": []}
+  },
+  "record": [],
+  "suggested_grade": "D",
+  "grade_reason": "In 2026 Jake Johnson spoke about AI (benefits for southern Minnesota, 'potential harm', tech billionaires) and campaigned for a data center moratorium on local-impact grounds, but nothing found acknowledges catastrophic risk from AI.",
+  "notes": "8 web searches ran, none refused. Campaign site: https://www.jakejohnsonforcongress.com/ (the site: search returned no pages from it; the data center plan and press release pages were opened directly and contain no mention of AI or artificial intelligence). The quote is from the New Ulm Journal article (also reprinted word for word by Blandin on Broadband, https://blandinonbroadband.org/2026/08/19/congressional-candidate-jake-johnson-cd1-talks-about-data-centers-at-new-ulm-town-hall-meeting-brown-county/); the article dated 19 August 2026 says the town hall was held 'Monday', so the date 2026-08-17 is inferred. The same article paraphrases him (not quoted) as saying AI can help move society forward but there is 'justifiable fear of what AI could do if misused'; this is the reporter's wording and was left out of statements. In October 2026 he called a Finstad campaign ad AI-altered and a fake (KTTC, https://www.kttc.com/2026/10/13/johnson-talks-legal-action-over-finstad-ad-he-calls-ai-fake-finstad-says-he-wont-pull-spot/); deepfakes are level D and not included. Search results about other people named Johnson (Speaker Mike Johnson, Rep. Julie Johnson) were ignored. He was not in Congress, so he did not co-sponsor the Ban Artificial Superintelligence Act or sign the House letters."
+}

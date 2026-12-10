@@ -101,6 +101,20 @@
     "boundary"
    ],
    "reason": "States that AI models could pose catastrophic risks including mass casualty events; between B and C (misuse only) because the listed harms partly concern weapons development."
+  },
+  {
+   "date": "2026-12-01",
+   "venue": "POLITICO by Decoded Summit, San Francisco (on stage)",
+   "quote": "We have to avoid sleepwalking into a catastrophe,",
+   "context": "Wiener announced he is working with Rep.-elect Manny Rutinel on federal legislation \"to slow down dramatically the development of powerful AI\", including caps on compute used for certain research and training, mandated disclosures and outside audits.",
+   "source_label": "POLITICO via Yahoo News, 2 Dec 2026 (01:48 UTC)",
+   "url": "https://www.yahoo.com/news/politics/articles/wiener-warns-against-sleepwalking-catastrophe-014804236.html",
+   "level": "B",
+   "flags": [
+    "bill_or_action"
+   ],
+   "reason": "Warns of catastrophe from powerful AI, not limited to misuse, without extinction framing.",
+   "read_at_source": true
   }
  ],
  "positions": {
@@ -143,12 +157,12 @@
    ]
   },
   "rsi": {
-   "value": "none",
-   "note": "Says Congress must 'deal with recursive self-improvement' and calls it a recipe for total loss of control, but does not call for a ban.",
+   "value": "yes",
+   "note": "In a post of 6 December 2026 he said the legislation he is drafting would 'put a stop to runaway RSI (AI that builds stronger and stronger AI without human involvement)'. Counted as yes by analogy with Oz's ruling that 'rein in' is strong enough; set by the assistant on 9 December 2026 and not yet reviewed by Oz.",
    "sources": [
     [
-     "MIT Technology Review, 9 November 2026",
-     "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/"
+     "X post, 6 December 2026",
+     "https://x.com/Scott_Wiener/status/2129367005065363936"
     ]
    ]
   }
@@ -168,9 +182,14 @@
    "Campaign platform proposes a federal AI safety regulator, minimum safety standards verified by third parties, steep fines, and court power to stop development for repeat violators.",
    "Mission Local, 12 May 2026",
    "https://missionlocal.org/2026/05/sf-congress-scott-wiener-tech-ai-safety-platform/"
+  ],
+  [
+   "On 1 Dec 2026 announced he is drafting, with Rep.-elect Rutinel, federal legislation to cap compute for certain frontier AI research and training; by 7 Dec had pledged to cosponsor the SAFE AI Act (per Beyer's office).",
+   "POLITICO via Yahoo News, 2 Dec 2026; Office of Rep. Don Beyer, 7 Dec 2026",
+   "https://www.yahoo.com/news/politics/articles/wiener-warns-against-sleepwalking-catastrophe-014804236.html"
   ]
  ],
  "suggested_grade": "B",
  "grade_reason": "In 2026 he said in his own words that we are in a very dangerous moment for loss of control over AI and that recursive self-improvement is a recipe for total loss of control; he also co-signed a statement warning of catastrophe from racing ahead of alignment. No dismissive statement was found.",
- "notes": "Six web searches ran, none refused; all pages relied on were downloaded and quotes checked character by character against the page text. A reviewer may consider A for the 'total loss of control' quote; I chose B because he does not say the loss would be permanent. MIT Technology Review also quotes him: 'This is about the future of humanity, and we want to make sure that the public has a say and that the public knows what's going on' (left out because it describes the stakes of AI policy rather than saying AI threatens humanity; reviewer may weigh it under ruling 1). Interview date 2026-11-06 is inferred from 'I spoke with Wiener on Friday' in an article dated Monday 9 November 2026. The campaign platform page is undated; 2026-05-12 is the date Mission Local reported the platform. The 3 September joint statement is dated 3 September on the co-signer's page and 4 September on Wiener's own press release. As a state senator he could not co-sponsor the Ban Artificial Superintelligence Act and no source shows him endorsing it. Paraphrases left out: Bloomberg Government's description that the pacing agreement would pause new models; a search-result summary (source page not opened) saying he rejected a blanket data center pause in a 1 October debate with Connie Chan."
+ "notes": "Six web searches ran, none refused; all pages relied on were downloaded and quotes checked character by character against the page text. A reviewer may consider A for the 'total loss of control' quote; I chose B because he does not say the loss would be permanent. MIT Technology Review also quotes him: 'This is about the future of humanity, and we want to make sure that the public has a say and that the public knows what's going on' (left out because it describes the stakes of AI policy rather than saying AI threatens humanity; reviewer may weigh it under ruling 1). Interview date 2026-11-06 is inferred from 'I spoke with Wiener on Friday' in an article dated Monday 9 November 2026. The campaign platform page is undated; 2026-05-12 is the date Mission Local reported the platform. The 3 September joint statement is dated 3 September on the co-signer's page and 4 September on Wiener's own press release. As a state senator he could not co-sponsor the Ban Artificial Superintelligence Act and no source shows him endorsing it. Paraphrases left out: Bloomberg Government's description that the pacing agreement would pause new models; a search-result summary (source page not opened) saying he rejected a blanket data center pause in a 1 October debate with Connie Chan. News sweep of 30 November to 9 December 2026 (run 9 December 2026): 1 statement and 1 record item added."
 }

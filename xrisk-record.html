@@ -153,7 +153,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     <nav id="nav" aria-label="Sections"></nav>
   </header>
   <main id="view"></main>
-  <footer>Quotes are short excerpts; follow each link for full context. Last updated 30 November 2026.</footer>
+  <footer>Quotes are short excerpts; follow each link for full context. Last updated 10 December 2026.</footer>
 </div>
 
 <script>
@@ -176,7 +176,7 @@ const XPOSTS = {}; /*XPOSTS*/
 const XSENATORS = []; /*XSENATORS*/
 // senators-elect and lame-duck senators, by page id; filled in by site/build.py from data/status.csv
 const STATUS = {}; /*STATUS*/
-const STATUS_NAME = {"senator-elect":"Senator-elect", "representative-elect":"Representative-elect", "lame duck":"Lame duck", "race undecided":"Race undecided"};
+const STATUS_NAME = {"senator-elect":"Senator-elect", "representative-elect":"Representative-elect", "lame duck":"Lame duck", "race undecided":"Race undecided", "left office":"Left office"};
 const POS = {yes:"Yes",no:"No",mixed:"Mixed / conditional",none:"No stated position"};
 const POS_SHORT = {yes:"Yes",no:"No",mixed:"Mixed",none:"Not stated"};
 const S = [
@@ -188,6 +188,8 @@ const S = [
       intl:["yes","Urged a Trump–Xi treaty; his bill directs the US to seek international agreements against superintelligence.",[["Statement, 11 May 2026","https://www.sanders.senate.gov/press-releases/news-sanders-statement-on-upcoming-u-s-china-ai-talks/"],["X post, 12 Sep 2026","https://x.com/SenSanders/status/2098847403134611522"],["Bill, 23 Sep 2026","https://www.wcax.com/2026/09/23/sen-bernie-sanders-unveils-bill-ban-artificial-superintelligence-create-department-ai/?outputType=amp"]]],
       rsi:["yes","Rests on the bill he introduced, not on a statement of his own. His Ban Artificial Superintelligence Act (S. 5493) treats the capacity to automate or greatly accelerate AI research and development as a warning sign of superintelligence, bars releasing systems that could develop it, and requires any system showing it to be paused and, if that cannot be fixed within 30 days, shut down. His co-author Rep. Casar describes this as a ban on recursive self-improvement. Sponsoring this bill is counted as Yes by a reviewer's ruling of 15 November 2026.",[["Bill text, Sanders office","https://www.sanders.senate.gov/wp-content/uploads/Ban-Artificial-Superintelligence-Act.pdf"],["Rep. Casar on X, 23 Sep 2026","https://x.com/RepCasar/status/2102790034818474051"],["Semafor, 23 Sep 2026","https://www.semafor.com/article/09/23/2026/progressive-democrats-push-superintelligence-ban"]]]},
  stmts:[
+  ["2 Dec 2026","Senate floor speech (remarks as prepared)","And that is the concern that if AI becomes smarter than human beings — which most scientists believe could happen in the very near future –there is a real possibility that AI could escape human control and threaten the very existence of humanity.","Speech calling AI a national emergency; he said he would work to pass legislation that pauses advanced AI and bans superintelligence. The text is his office's prepared remarks, which may differ slightly from what he said.","Senate press release","https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/","found on the page by a second check run by a language model",null,"A"],
+  ["1 Dec 2026","Statement on the Senate majority leader election","Stand up to Big Tech Oligarchs and protect the American people from the dangers of AI, which threatens our jobs, our privacy, the well-being of our kids and the very future of humanity.","One item in a list of priorities for the new Democratic majority, after Schumer defeated Van Hollen, whom Sanders had backed.","Senate press release","https://www.sanders.senate.gov/press-releases/sanders-statement-on-the-senate-majority-leader-election/","found on the page by a second check run by a language model",null,"A"],
   ["15 Sep 2026","CBS News interview","the potential danger of AI, is probably greater than nuclear weapons","Asked whether he equates AI with nuclear weapons. He also defended 20-year prison terms for violating his proposed ban.","CBS News","https://www.cbsnews.com/news/bernie-sanders-interview-ai-nuclear-weapons/",1,null,"B"],
   ["12 Sep 2026","X post, @SenSanders","Trump and Xi must negotiate a treaty to pause AI and ban superintelligence","Response to AI chief executives calling for a slowdown.","Newsweek","https://newsweek.com/lawmakers-call-for-government-intervention-after-ai-leaders-issue-warning-12435930",1,"https://x.com/SenSanders/status/2098847403134611522","A"],
   ["23 Sep 2026","Press release introducing the Ban Artificial Superintelligence Act","Scientists have been clear: AI is an existential threat to humanity.","His statement in the joint release with Rep. Greg Casar. He added that it must be treated as such and that Congress must act before it is too late.","House press release (Rep. Casar)","https://casar.house.gov/media/press-releases/news-casar-sanders-introduce-legislation-create-new-federal-agency-ban",1,null,"A"],
@@ -244,21 +246,23 @@ const S = [
   ["Reported to have objected on 29 Sep 2026 to unanimous passage of the Artificial Intelligence Risk Management and Security Act, which would create a pre-release safety board review.","Implicator, 30 Sep 2026","https://www.implicator.ai/cruz-blocks-ai-bill-requiring-45-day-model-access-as-trump-backs-voluntary-accord/"],
   ["SANDBOX Act: lets AI developers seek waivers from federal regulations.","Senate Commerce Committee release","https://www.commerce.senate.gov/press/rep/release/we-must-do-both-commerce-chairman-ted-cruz-talks-ai-acceleration-risk-management-at-axios-and-politico-summits/"]],
  gaps:["The catastrophic-risk bill with Sens. Klobuchar and Thune was not located; its text would matter for this record."]},
-{id:"slotkin",bioguide:"S001208",name:"Elissa Slotkin",seat:"Democrat · Michigan",grade:"D",
- why:"Senator Slotkin has not acknowledged catastrophic risk from AI. Her statements on AI are about keeping human control over its use in lethal military and nuclear decisions.",
- flag:"Possibly out of date. Her most detailed AI statements predate the September 2026 debate, and searches found nothing from her on it. This record needs a deeper search.",
- pos:{pause:["none","None found."],
-      slow:["none","None found. She has called for a Manhattan Project-style effort to win the AI race with China.",[["Speech, 5 Sep 2025","https://www.slotkin.senate.gov/2025/09/08/icymi-slotkin-lays-out-new-vision-for-american-national-security-keyed-to-middle-class-priorities"]]],
+{id:"slotkin",bioguide:"S001208",name:"Elissa Slotkin",seat:"Democrat · Michigan",grade:"B",
+ why:"Senator Slotkin has acknowledged the risk of humans losing control of AI, without describing it as a threat of extinction. Rolling out an AI plan in December 2026, she called for an immediate pause on frontier AI development and on recursive self-improvement, to give companies time to build the controls needed to \"ensure humans run AI and not the other way around\".",
+ flag:"Updated on 10 December 2026 from her AI plan of 7 December. Her full plan document and a TIME interview of the same day were not read.",
+ pos:{pause:["yes","Her AI plan of 7 December 2026 calls for an immediate pause on the development of frontier AI models, to give companies time to create safeguards.",[["Senate press release, 7 Dec 2026","https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/"]]],
+      slow:["yes","Her AI plan of 7 December 2026 calls for an immediate pause on the development of frontier AI models. In September 2025 she had called for a Manhattan Project-style effort to win the AI race with China.",[["Senate press release, 7 Dec 2026","https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/"]]],
       intl:["none","None found. She proposed technology alliances among allies against Chinese coercion, which the definition excludes. Her name is not among the 17 signatories of a letter urging an agreement with China.",[["Speech, 5 Sep 2025","https://www.slotkin.senate.gov/2025/09/08/icymi-slotkin-lays-out-new-vision-for-american-national-security-keyed-to-middle-class-priorities"],["Letter, 23 Sep 2026","https://www.commerce.senate.gov/wp-content/uploads/2026/09/FINAL-China-AI-Diplomacy-Letter-9.23.26.pdf"]]],
-      rsi:["none","None found. Only the collected X posts were searched for this."]},
+      rsi:["yes","Her AI plan of 7 December 2026 calls for an immediate pause on recursive self-improvement. A pause is counted here as a temporary ban.",[["Senate press release, 7 Dec 2026","https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/"]]]},
  stmts:[
+  ["7 Dec 2026","Press release, AI plan","We must give the AI companies time to create the safeguards and controls necessary to ensure humans run AI and not the other way around.","Rolling out a plan that calls for an immediate pause on frontier AI development and recursive self-improvement, on data center build-out until states set rules, and on sales of top chips to China, plus a joint committee of Congress on AI.","Senate press release","https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/","found on the page by a second check run by a language model",null,"B"],
   ["12 Jun 2026","ChinaTalk podcast","A human being must be the decision maker","On rules for military and veterans' benefits uses of AI. She said Congress should be discussing AI every day.","ChinaTalk transcript","https://www.chinatalk.media/p/sen-slotkin-ndaa-ai-guardrails-and",1,null,"D"],
   ["17 Mar 2026","Press release, AI Guardrails Act","Congress is behind in putting left and right limits on the use of AI","Bill limits Pentagon use of AI in lethal force, domestic surveillance and nuclear weapons.","Senate press release","https://www.slotkin.senate.gov/?p=2567","found on the page by a second check run by a language model",null,"D"],
   ["5 Sep 2025","Speech, Council on Foreign Relations","We need to get our ass in gear on the tech arms race","Called winning on AI the most important part of the technology race with China.","Senate press release","https://www.slotkin.senate.gov/2025/09/08/icymi-slotkin-lays-out-new-vision-for-american-national-security-keyed-to-middle-class-priorities",1,null,"D"]],
  record:[
   ["AI Guardrails Act provisions adopted in the Senate defense authorization markup, per her account.","ChinaTalk, 12 Jun 2026","https://www.chinatalk.media/p/sen-slotkin-ndaa-ai-guardrails-and"],
-  ["Reported to have joined Sens. Warren, Schumer and Kim on a measure restricting foreign AI capabilities.","Axios, 23 Sep 2026","https://www.axios.com/2026/09/23/sanders-casar-bill-dem-ai-approach-regulation"]],
- gaps:["No statement found on superintelligence, loss of control, a pause, or a slowdown."]}
+  ["Reported to have joined Sens. Warren, Schumer and Kim on a measure restricting foreign AI capabilities.","Axios, 23 Sep 2026","https://www.axios.com/2026/09/23/sanders-casar-bill-dem-ai-approach-regulation"],
+  ["Released an AI plan on 7 December 2026 calling for pauses on frontier AI development, data center build-out and top chip sales to China, an AI Bill of Rights, and a Joint Select Committee on AI.","Senate press release, 7 Dec 2026","https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/"]],
+ gaps:["No statement found that names extinction or another catastrophic outcome from AI."]}
 ];
 
 S.push(...XSENATORS);
@@ -289,14 +293,17 @@ function tier(url){
 }
 const elect = s => /-elect$/.test((STATUS[s.id] || {}).kind || "");
 const lame = s => (STATUS[s.id] || {}).kind === "lame duck";
+// Someone who has left Congress since the election (resigned, or an appointed senator whose successor was seated early).
+// Their record is kept and can be found by search, but they are in neither the current nor the next Congress.
+const left = s => (STATUS[s.id] || {}).kind === "left office";
 // Which Senate the map and the chart show: the current one, or the one seated on 3 January 2027.
 let senate = "current";
-const inSenate = s => !house(s) && (senate === "current" ? !elect(s) : !lame(s));
+const inSenate = s => !house(s) && !left(s) && (senate === "current" ? !elect(s) : !lame(s));
 // The same choice for the House: the current House, or the one seated on 3 January 2027.
-// Six sitting representatives are senators-elect. Their one record is kept with the Senate and has "house", their current
+// Five sitting representatives are senators-elect (a sixth, Kevin Hern, was seated in the Senate on 30 November 2026). Their one record is kept with the Senate and has "house", their current
 // district, so they also count in the current House.
 const sittingRep = s => !house(s) && !!s.house && elect(s);
-const inHouse = s => senate === "current" ? (house(s) && !elect(s)) || sittingRep(s) : house(s) && !lame(s);
+const inHouse = s => !left(s) && (senate === "current" ? (house(s) && !elect(s)) || sittingRep(s) : house(s) && !lame(s));
 const stateOf = s => s.seat.split(" · ")[1].split(",")[0];
 const STATE_PATHS = {}; /*STATE_PATHS*/
 const GRADE_COLOR = {A:"var(--g5)", B:"var(--g4)", C:"var(--g3)", D:"var(--g2)", F:"var(--g1)"};
@@ -332,8 +339,8 @@ function matches(s){
   if (!q) return true;
   const zip = zipDistricts(q);
   // A zip code lists the state's senators and senators-elect, the sitting representative of each district it is in,
-  // and the representative-elect of each district it will be in from 3 January 2027.
-  if (zip) return house(s) ? (elect(s) ? zipDistricts(q, true).some(d => inDistrict(s, d)) : zip.some(d => inDistrict(s, d)) || zipDistricts(q, true).some(d => wonDistrict(s, d))) : zip.some(d => stateOf(s) === d[0]);  // a senator-elect who is a sitting representative is listed for the whole state
+  // and the representative-elect of each district it will be in from 3 January 2027. People who have left office are not listed.
+  if (zip) return !left(s) && (house(s) ? (elect(s) ? zipDistricts(q, true).some(d => inDistrict(s, d)) : zip.some(d => inDistrict(s, d)) || zipDistricts(q, true).some(d => wonDistrict(s, d))) : zip.some(d => stateOf(s) === d[0]));  // a senator-elect who is a sitting representative is listed for the whole state
   if (Object.keys(STATE_PATHS).some(n => n.toLowerCase() === q)) return stateOf(s).toLowerCase() === q;
   const text = `${s.name} ${s.seat} ${STATUS[s.id] ? STATUS_NAME[STATUS[s.id].kind] : ""} grade ${s.grade}`.toLowerCase();
   return q.split(/\s+/).every(w => text.includes(w));

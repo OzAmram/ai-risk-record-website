@@ -38,18 +38,18 @@ TAIL = ('\nlet n=0;for(const s of S){const h=viewSenator(s);if(/undefined|NaN|\\
         'for(const s of S.filter(s=>house(s)&&elect(s))){const st=stateOf(s);const z=Object.keys(ZIPS.zips).find(z=>zipDistricts(z,true).some(d=>inDistrict(s,d)));'
         'if(!z)throw new Error("no zip code leads to representative-elect "+s.name);query=z;if(!S.filter(matches).includes(s))throw new Error("zip lookup misses representative-elect "+s.name);}'
         'query="00000";if(S.filter(matches).length||!viewIndex().includes("was not found"))throw new Error("unknown zip code not handled");query="";'
-        'const both=S.filter(sittingRep);if(both.length!==6)throw new Error(both.length+" senators-elect are marked as sitting representatives, expected 6");'
+        'const both=S.filter(sittingRep);if(both.length!==5)throw new Error(both.length+" senators-elect are marked as sitting representatives, expected 5");'
         'chamber="house";senate="current";const hi=viewIndex();chamber="senate";'
         'for(const s of both){if(!hi.includes("#"+s.id+"\\""))throw new Error(s.name+" is missing from the House index");if(!inHouse(s)||inSenate(s))throw new Error(s.name+" is not counted in the current House only");'
         'senate="next";if(inHouse(s)||!inSenate(s))throw new Error(s.name+" is not counted in the next Senate only");senate="current";'
         'const z=Object.keys(ZIPS.zips).find(z=>zipDistricts(z).some(d=>inDistrict(s,d)));if(!z)throw new Error("no zip code leads to the House district of "+s.name);}'
-        'if(S.filter(inHouse).length!==nh-S.filter(s=>house(s)&&elect(s)).length+6)throw new Error("current House count does not include the six");'
+        'const gone=S.filter(left);if(gone.length!==2||gone.some(s=>inHouse(s)||inSenate(s)))throw new Error("expected two people who have left office, in neither chamber");senate="next";if(gone.some(s=>inHouse(s)||inSenate(s)))throw new Error("someone who left office is counted in the next Congress");senate="current";for(const z of["90012","73102"]){query=z;if(S.filter(matches).some(left))throw new Error("zip "+z+" lists someone who has left office");}query="";if(S.filter(inHouse).length!==nh-S.filter(s=>house(s)&&elect(s)).length-gone.filter(house).length+5)throw new Error("current House count does not include the five");'
         'print("current House: "+S.filter(inHouse).length+" sitting representatives, including "+both.length+" who are senators-elect");'
         'if(S.length-nh!==119)throw new Error("Senate side no longer has 119 people");'
         'print(nh+" House records; "+(n-nh)+" Senate-side records");'
         'const sen=S.filter(s=>!house(s)),hou=S.filter(house);'
         'print(n+" people rendered, plus index and methodology; Senate: "+sen.filter(elect).length+" senators-elect, "+sen.filter(lame).length+" lame ducks; House: "'
-        '+hou.filter(elect).length+" representatives-elect, "+hou.filter(lame).length+" lame ducks");')
+        '+hou.filter(elect).length+" representatives-elect, "+hou.filter(lame).length+" lame ducks; "+gone.length+" left office");')
 script = re.search(r"(?s)<script>(.*)</script>", open(sys.argv[1]).read()).group(1)
 with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as f:
     f.write(STUBS + script + TAIL)

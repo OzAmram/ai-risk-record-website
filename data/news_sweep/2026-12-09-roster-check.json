@@ -1,0 +1,110 @@
+{
+ "searches": [
+  "Alaska Senate Peltola Sullivan certified results",
+  "Begich Alaska House race called",
+  "Senate Democratic leader election Schumer Van Hollen result",
+  "Mississippi Senate Scott Colom certified results December 2026",
+  "Alaska Senate election contest lawsuit filed deadline Peltola November 28",
+  "Hyde-Smith concede Colom certification Mississippi Senate",
+  "Mississippi 2026 general election certified results Secretary of State Watson certifies",
+  "last uncalled House race 2026 called recount December",
+  "Tennessee congressional district race called uncalled November 2026 winner",
+  "governor appoints Senate vacancy December 2026 Minnesota Tennessee senator appointed",
+  "congressman resigns OR dies December 2026 House vacancy",
+  "Klobuchar Blackburn Senate seat appointment successor governor-elect",
+  "Abdul El-Sayed AI \"existential threat\" December 2026",
+  "El-Sayed \"AI Under Control\" plan senator-elect",
+  "Senator-elect Abdul El-Sayed artificial intelligence says"
+ ],
+ "search_count_note": "15 web searches run (one per string above). Pages opened with WebFetch are the source urls below.",
+ "findings": [
+  {
+   "question": 1,
+   "finding": "Alaska Division of Elections certified the midterm on Monday 23 Nov 2026; Peltola just over 50% first-choice vs Sullivan just under 46%, margin about 12,000. Certification opened a five-day window for a court challenge or recount request; article reports none filed at that time.",
+   "confirmed": true,
+   "source_label": "Alaska Public Media",
+   "url": "https://alaskapublic.org/news/politics/elections/2026-11-23/alaska-certifies-midterm-election-starting-the-clock-for-challenges-and-recounts",
+   "date_of_source": "2026-11-23"
+  },
+  {
+   "question": 1,
+   "finding": "Sullivan conceded on 24 Nov 2026, writing \"I accept the results certified by the Division of Elections.\" Justice Department said in a filing its lawsuit to block certification \"is now moot.\" Federal and state investigations (namesake candidate) ongoing. I did not find a source confirming whether anything was filed after the five-day window closed (about 28 Nov), so 'nothing pending' is not confirmed.",
+   "confirmed": true,
+   "source_label": "Democracy Docket",
+   "url": "https://www.democracydocket.com/?p=82553",
+   "date_of_source": "2026-11-24"
+  },
+  {
+   "question": 2,
+   "finding": "Republican Rep. Nick Begich won reelection over independent Bill Hill (Democratic-endorsed) via ranked-choice tabulation on Wednesday (18 Nov 2026); about 51.4% to 48.7%. Associated Press story. Seat also included in 23 Nov certification per Alaska's News Source headline (headline only, not opened).",
+   "confirmed": true,
+   "source_label": "Associated Press via Boston 25 News",
+   "url": "https://www.boston25news.com/news/national/republican-nick/ON7V7XCXZI5AJGEXTYLBQILASE/?outputType=amp",
+   "date_of_source": "2026-11-19"
+  },
+  {
+   "question": 3,
+   "finding": "Secretary of State Michael Watson announced official results from all 82 counties were in (Colom 479,404, 49.3%; Hyde-Smith 471,817, 48.6%). Article does not use the word certified. Hyde-Smith conceded 11 Nov (search result only). Statewide certification NOT confirmed from any page I opened.",
+   "confirmed": false,
+   "source_label": "WLOX",
+   "url": "https://www.wlox.com/2026/11/14/ms-secretary-state-releases-final-election-numbers/",
+   "date_of_source": "2026-11-13"
+  },
+  {
+   "question": 4,
+   "finding": "Chuck Schumer reelected Senate Democratic leader on Tuesday 1 Dec 2026, defeating Chris Van Hollen by secret ballot; \"The vote was 38-12 in favor of Schumer\" according to three people familiar with the outcome (anonymous sourcing).",
+   "confirmed": true,
+   "source_label": "Associated Press via Anchorage Daily News",
+   "url": "https://www.adn.com/nation-world/2026/12/01/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen/",
+   "date_of_source": "2026-12-01"
+  },
+  {
+   "question": 5,
+   "finding": "Minnesota 1st District: Democrat Jake Johnson defeated Republican Rep. Brad Finstad after a recount (lead of 324 votes in official results); NBC News projection, described as the last uncalled race. Newsweek separately says AP called it for Johnson on 3 Dec and certification was expected 8 Dec (certification not confirmed).",
+   "confirmed": true,
+   "source_label": "NBC Washington (NBC News)",
+   "url": "https://www.nbcwashington.com/elections/democrat-wins-recount-minnesota-house-majority-260-seats/4191499/?amp=1",
+   "date_of_source": "2026-12-04"
+  },
+  {
+   "question": 5,
+   "finding": "Louisiana 5th (Patricia Moore D v. Gabe Firment R) and 6th (Chauna Banks D v. Blake Miguez R) go to runoffs on 12 Dec 2026; still undecided.",
+   "confirmed": true,
+   "source_label": "Newsweek",
+   "url": "https://newsweek.com/democrats-may-still-win-3-more-house-seats-map-shows-uncalled-midterm-races-12787261",
+   "date_of_source": "2026-12-04"
+  },
+  {
+   "question": 5,
+   "finding": "Tennessee 4th District: search result says DesJarlais conceded to Democrat Victoria Broderick on 16 Nov 2026. Page returned 403, so not opened; not confirmed.",
+   "confirmed": false,
+   "source_label": "Tennessee Lookout (search result only)",
+   "url": "https://tennesseelookout.com/2026/11/16/desjarlais-concedes-tennessee-4th-congressional-district-to-democrat-victoria-broderick/",
+   "date_of_source": "2026-11-16"
+  },
+  {
+   "question": 6,
+   "finding": "House Clerk vacancies page: Rep. Jimmy Gomez (California 34th) \"Resigned December 03, 2026\", seat vacant. Rep. Kevin Hern (Oklahoma 1st) \"Resigned November 27, 2026\"; Rep. Mark Tedford took the oath for that seat on 30 Nov 2026.",
+   "confirmed": true,
+   "source_label": "Office of the Clerk, US House",
+   "url": "https://clerk.house.gov/Members/ViewVacancies",
+   "date_of_source": "accessed 2026-12-09"
+  },
+  {
+   "question": 6,
+   "finding": "No Senate appointee for Minnesota (Klobuchar, governor-elect) or Tennessee (Blackburn) found. Search results (not opened) say appointments are expected but name no one; Bloomberg Government 10 Nov headline 'Klobuchar, Blackburn Appointees to Join Big Bloc of New Senators'. No deaths of members found. Senate-side resignations/appointments in the window not confirmed either way.",
+   "confirmed": false,
+   "source_label": "search results only",
+   "url": "https://news.bgov.com/bloomberg-government-news/klobuchar-blackburn-appointees-to-join-big-bloc-of-new-senators",
+   "date_of_source": "2026-11-10"
+  },
+  {
+   "question": 7,
+   "finding": "No news article or campaign page dated 30 Nov - 9 Dec 2026 quoting El-Sayed on AI was found. Newest results are October 2026 (e.g. 'AI Under Control' plan release on campaign site, Oct 2026). The 8 Dec post 'This is an existential threat to humanity' was not found or verified.",
+   "confirmed": false,
+   "source_label": "none found",
+   "url": "https://abdulforsenate.com/2026/10/new-as-big-tech-billionaires-let-ai-wreak-havoc-abdul-el-sayed-releases-plan-to-get-ai-under-control/",
+   "date_of_source": "2026-10 (outside window; not opened)"
+  }
+ ]
+}

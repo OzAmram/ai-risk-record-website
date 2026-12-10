@@ -287,7 +287,7 @@ status = {}
 if args.status:
     with open(args.status, newline="") as f:
         for r in csv.DictReader(f):
-            if r["status"] not in ("senator-elect", "lame duck", "race undecided"):
+            if r["status"] not in ("senator-elect", "lame duck", "race undecided", "left office"):
                 raise SystemExit(f"Unknown status: {r}")
             status[page_id[r["bioguide"]]] = {"kind": r["status"], "note": r["note"], "label": r["source_label"], "url": r["source_url"]}
 

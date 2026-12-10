@@ -55,6 +55,7 @@ parser.add_argument("--elect", help="CSV of representatives-elect written by dat
 parser.add_argument("--leaving", help="CSV of sitting members not among the 2026 winners")
 parser.add_argument("--summaries", help="CSV (bioguide, summary, grade) of written sentences shown after the grade, from data/house/merge_summaries.py. "
                     "Used only while the record's grade is still the grade the sentence was written for")
+parser.add_argument("--changes", help="CSV of changes since the election (data/house/status_changes.csv): id, kind ('left office' or 'seated'), note, source_label, source_url")
 parser.add_argument("--election", help="Table of 2026 House results (data/house/election_2026.csv); gives each returning member the district they won")
 parser.add_argument("--out", required=True)
 args = parser.parse_args()
@@ -116,6 +117,19 @@ if args.elect:
                            "state": r["state"], "district": r["district"], "elect": True})
             status[r["id"]] = {"kind": "representative-elect", "label": r["source_label"], "url": r["source_url"],
                                "note": f"Elected 3 November 2026; takes office 3 January 2027. {r['previous']} {r['background']}".strip()}
+
+if args.changes:
+    with open(args.changes, newline="") as f:
+        for r in csv.DictReader(f):
+            if r["id"] not in {m["bioguide"] for m in roster}:
+                raise SystemExit(f"Status change for someone not in the roster or the members-elect list: {r}")
+            if r["kind"] == "left office":
+                status[r["id"]] = {"kind": "left office", "label": r["source_label"], "url": r["source_url"], "note": r["note"]}
+            elif r["kind"] == "seated":  # a member-elect sworn in early: now a sitting member, so no mark
+                del status[r["id"]]
+                next(m for m in roster if m["bioguide"] == r["id"])["elect"] = False
+            else:
+                raise SystemExit(f"Unknown kind of status change: {r}")
 
 won = {}  # bioguide of a returning member -> the district they won in November 2026, in the form used in "seat"
 if args.election:
