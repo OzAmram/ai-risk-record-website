@@ -1,0 +1,57 @@
+{
+ "bioguide": "ELECT-TN-04-BRODERICK",
+ "member": "Victoria Broderick",
+ "searches": [
+  "Victoria Broderick Tennessee 4th district congress artificial intelligence",
+  "\"Victoria Broderick\" campaign website congress DesJarlais",
+  "\"Victoria Broderick\" AI superintelligence OR extinction OR \"existential\"",
+  "\"Victoria Broderick\" AI pause OR moratorium OR \"data center\"",
+  "\"Victoria Broderick\" China AI agreement OR treaty",
+  "\"Victoria Broderick\" \"AI safety\" OR \"artificial intelligence\" Lincoln County"
+ ],
+ "statements": [
+  {
+   "date": "2026-09-01",
+   "venue": "Campaign website platform ('make AI and Data Centers Accountable to Our Communities')",
+   "quote": "funding for workers navigating an AI-driven job market, oversight to catch and correct bias in AI systems, and firm limits on how AI is deployed in sensitive areas like healthcare and social media, particularly involving kids.",
+   "context": "Platform item on hyperscale data centers (water, power, local authority to say no, companies paying their share) and policies to 'keep people at the center of this technology'.",
+   "source_label": "Victoria Broderick for Tennessee, platform page (item last updated 1 September 2026)",
+   "url": "https://www.victoria4tennessee.org/more-about-my-platform",
+   "read_at_source": true,
+   "level": "D",
+   "flags": [],
+   "reason": "Jobs, bias, healthcare and children are outside the rubric's scope; no catastrophic risk is named."
+  }
+ ],
+ "positions": {
+  "slowdown": {
+   "value": "none",
+   "note": "Her platform would let cities and states set rules on data center development 'including the ability to say no', but her stated reasons are water, power grids and costs to ratepayers, not risks from AI itself, so under the rubric this is 'none'.",
+   "sources": [
+    [
+     "Victoria Broderick for Tennessee, platform page",
+     "https://www.victoria4tennessee.org/more-about-my-platform"
+    ]
+   ]
+  },
+  "pause": {
+   "value": "none",
+   "note": "No statement found.",
+   "sources": []
+  },
+  "intl": {
+   "value": "none",
+   "note": "No statement found.",
+   "sources": []
+  },
+  "rsi": {
+   "value": "none",
+   "note": "No statement found.",
+   "sources": []
+  }
+ },
+ "record": [],
+ "suggested_grade": "D",
+ "grade_reason": "In 2026 Victoria Broderick spoke about AI (a 'dangerous spot', guardrails for consumers and workers, data centers, jobs, bias, children), but nothing found acknowledges catastrophic risk from AI.",
+ "notes": "6 web searches ran, none refused. Campaign site https://www.victoria4tennessee.org/ (the episode page gives Victoria4Tennessee.com). The podcast quote is from the transcript on the episode page (also served as https://share.transistor.fm/s/4a5e1558/transcript.srt); the transcript is broken into caption lines and the quote joins consecutive lines with single spaces, with no words changed. The transcript appears machine-made ('a spec specifically' is probably a stumble or transcription error, left as is). The date is the episode's publication date; the recording date is not given. The platform quote is the end of a sentence that begins 'I'll also prioritize policies that keep people at the center of this technology:'; it was cut there to stay under 300 characters, and the text sits in a collapsed section of the page; its date is the item's 'updatedAt' value in the page data, not a statement date. Also downloaded and checked with no AI content: the campaign home and about pages, the NewsChannel 5 interview after her win, and Roll Call (24 November 2026). Tennessee Lookout and Axios returned HTTP 403. She was not in Congress, so she did not co-sponsor the Ban Artificial Superintelligence Act or sign the House letters. Search results about other people named Broderick (Broderick McDonald, an AI safety researcher) were ignored. Removed by the assistant on 15 December 2026: a podcast quote (Left Out Loud, 24 March 2026, https://share.transistor.fm/s/4a5e1558) taken from a machine-made transcript with visible errors (\"I'm going to Congress to change these things because I've not only witnessed it firsthand, I know that a spec specifically when it comes to ai, we are in a dang...\"); level D, so the grade is unchanged."
+}

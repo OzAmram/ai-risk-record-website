@@ -78,6 +78,21 @@
     "boundary"
    ],
    "reason": "Treats AI safety as an urgent crisis in general terms without naming a catastrophic harm; the letter itself is handled centrally and not graded here."
+  },
+  {
+   "date": "2026-12-14",
+   "venue": "Press release introducing the International AI Safety Act",
+   "quote": "We don’t talk to the Chinese because we trust them or agree with them; we shouldn’t and don’t. We talk to the Chinese because—as with the USSR during the Cold War—all of our lives depend on it.",
+   "context": "Liccardo, Kiley, Moran and Ansari introduced a bill directing the State Department to negotiate verifiable AI safety safeguards with China (focused on loss of control and alignment failures, CBRN threats and major cyber risks) and to set up an AI 'red phone'.",
+   "source_label": "Rep. Sam Liccardo press release, 14 December 2026",
+   "url": "https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act",
+   "level": "B",
+   "flags": [
+    "boundary",
+    "bill_or_action"
+   ],
+   "reason": "Says US-China AI safety talks are needed because 'all of our lives depend on it', a survival framing (ruling 1); B is arguable since the threat is implied by the bill's focus on loss of control rather than stated. Lowered from A to B by the assistant, 15 Dec 2026: a catastrophic danger, but not an explicit statement of extinction or permanent loss of control.",
+   "read_at_source": true
   }
  ],
  "positions": {
@@ -116,9 +131,14 @@
    "Introduced, with Rep. Kevin Kiley (I-CA), a bill to establish U.S.-China coordination on frontier AI safety: negotiations on binding verifiable safeguards (including capability pacing), focus on loss of control and alignment failures and CBRN threats, a U.S.-China AI hotline, and $100 million for the Center for AI Standards and Innovation.",
    "House press release, 22 Sep 2026",
    "https://liccardo.house.gov/media/press-releases/new-bipartisan-ai-safety-bill-will-move-us-and-china-beyond-red-phone"
+  ],
+  [
+   "International AI Safety Act introduced 14 December 2026 by Reps. Liccardo, Kiley, Moran and Ansari: directs the State Department to pursue verifiable US-China AI safety safeguards focused on loss of control and alignment failures, CBRN threats and major cyber risks; creates a US-China AI 'red phone'; authorizes $20 million for CAISI to build common testing standards; allows registered US experts to work with Chinese counterparts. Bill number not found.",
+   "Rep. Liccardo press release, 14 December 2026",
+   "https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act"
   ]
  ],
  "suggested_grade": "A",
  "grade_reason": "In September 2026 he twice tied U.S.-China AI talks to 'all of our lives' / 'our collective lives', alongside warnings about superintelligence exceeding human control; this is graded A under the threat-to-survival ruling but is a boundary call, and B is the safe floor from his explicit loss-of-control statements. No dismissive statements found.",
- "notes": "Searches: 7 ran, 0 refused. Pages opened directly on liccardo.house.gov (press releases of 11, 16 and 22 Sep 2026; Hill op-ed repost dated 29 Sep 2026; Punchbowl repost 22 Sep 2026). He led (with Whitesides, Lieu and Trahan) the letter to Speaker Johnson first shared 11 Sep 2026 and sent 15/16 Sep with 107 signers; this appears to be the centrally handled 15 September letter, so its text (e.g. 'conflagration of risk', 'post-apocalyptic history') is left out; only his own quoted remark is included. No source shows him sponsoring or co-sponsoring the Ban Artificial Superintelligence Act (Sanders/Casar); not on any cosponsor list seen. Not opened: Washington Post op-ed (May 2025, 'referee, not a regulator' per search snippet), San Jose Spotlight/Mountain View Voice piece (May 2026) saying he favors tech partnerships over regulation, Punchbowl report that he would not cosponsor Rep. Obernolte's AI bill, and March 2026 press releases on the Pentagon and Anthropic; these look like D-level policy material, not dismissals. Bloomberg Tech paraphrase ('The law has not yet caught up with AI's abilities', via StartupHub, March 2026) not verified at source and left out."
+ "notes": "Searches: 7 ran, 0 refused. Pages opened directly on liccardo.house.gov (press releases of 11, 16 and 22 Sep 2026; Hill op-ed repost dated 29 Sep 2026; Punchbowl repost 22 Sep 2026). He led (with Whitesides, Lieu and Trahan) the letter to Speaker Johnson first shared 11 Sep 2026 and sent 15/16 Sep with 107 signers; this appears to be the centrally handled 15 September letter, so its text (e.g. 'conflagration of risk', 'post-apocalyptic history') is left out; only his own quoted remark is included. No source shows him sponsoring or co-sponsoring the Ban Artificial Superintelligence Act (Sanders/Casar); not on any cosponsor list seen. Not opened: Washington Post op-ed (May 2025, 'referee, not a regulator' per search snippet), San Jose Spotlight/Mountain View Voice piece (May 2026) saying he favors tech partnerships over regulation, Punchbowl report that he would not cosponsor Rep. Obernolte's AI bill, and March 2026 press releases on the Pentagon and Anthropic; these look like D-level policy material, not dismissals. Bloomberg Tech paraphrase ('The law has not yet caught up with AI's abilities', via StartupHub, March 2026) not verified at source and left out. News sweep of 9 to 15 December 2026 (run 15 December 2026): 1 statement and 1 record item added."
 }

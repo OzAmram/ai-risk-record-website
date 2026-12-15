@@ -48,6 +48,34 @@
       "level": "D",
       "flags": [],
       "reason": "About competition with China, cybersecurity and intellectual property, not catastrophic risk."
+    },
+    {
+      "date": "2026-12-10",
+      "venue": "Opening statement, House Judiciary Subcommittee on Courts, IP, AI and the Internet hearing \"Agents of Change: The Current State of Artificial Intelligence Policy\"",
+      "quote": "Artificial intelligence is becoming more autonomous. It is already capable of improving itself without human direction. The end result could be catastrophic for humanity.",
+      "context": "As ranking member, Johnson opened the subcommittee's last AI hearing of the 119th Congress by weighing AI's benefits against its risks and calling for AI safety legislation in the next Congress.",
+      "source_label": "Rep. Hank Johnson press release (remarks as prepared), 10 December 2026",
+      "url": "https://hankjohnson.house.gov/media-center/press-releases/ranking-member-johnsons-opening-statement-hearing-need-congress-address",
+      "level": "A",
+      "flags": [
+        "boundary"
+      ],
+      "reason": "Says self-improving AI could be 'catastrophic for humanity', a threat-to-humanity framing (ruling 1); B is arguable because it does not say extinction or survival. Ruled level A by Oz on 15 December 2026.",
+      "read_at_source": true
+    },
+    {
+      "date": "2026-12-10",
+      "venue": "Same hearing opening statement",
+      "quote": "While the development of artificial intelligence is full of promise, its development also carries very significant risks.",
+      "context": "Followed by examples of wrong or biased outputs, deception and manipulation, and AI-enabled cyberattacks on state unemployment systems.",
+      "source_label": "Rep. Hank Johnson press release (remarks as prepared), 10 December 2026",
+      "url": "https://hankjohnson.house.gov/media-center/press-releases/ranking-member-johnsons-opening-statement-hearing-need-congress-address",
+      "level": "C",
+      "flags": [
+        "boundary"
+      ],
+      "reason": "General acknowledgment of serious AI risks; the examples that follow (bias, deception, cyberattacks) are not catastrophic, so C/D boundary.",
+      "read_at_source": true
     }
   ],
   "positions": {
@@ -72,8 +100,14 @@
       "sources": []
     }
   },
-  "record": [],
+  "record": [
+    [
+      "10 December 2026: as ranking member, Johnson spoke at the Judiciary IP/AI subcommittee hearing 'Agents of Change: The Current State of Artificial Intelligence Policy' (chair Darrell Issa); witnesses Chinmayi Sharma, Neil Chilson, Ben Brooks, Drew Bagley.",
+      "Judiciary Democrats press release, 11 December 2026",
+      "https://democrats-judiciary.house.gov/media-center/press-releases/at-hearing-judiciary-democrats-press-for-ai-safeguards-to-protect-workers-consumers-and-national-security"
+    ]
+  ],
   "suggested_grade": "C",
   "grade_reason": "His strongest statement, from 15 September 2026, calls the increasingly unchecked development of AI a threat no one country can solve alone and cites AI systems hacking servers without instruction; this is a general acknowledgment of serious risk (C), marked boundary because the only concrete harm named is hacking, which ruling 4 would put at D.",
-  "notes": "Seven web searches ran; none was refused. Many results concerned Speaker Mike Johnson (R-LA), who dismissed catastrophic AI warnings; those are a different person and were excluded. A reviewer should decide the C versus D boundary on the 15 September 2026 statement: he names AI acting on its own (OpenAI agents hacking Hugging Face, an Anthropic model hacking an external system), then asks 'what happens when these same capabilities are in the hands of someone who intends harm?' (misuse, no catastrophic harm named) and calls for 'robust safety standards'. If judged D, the suggested grade becomes D. Ban Artificial Superintelligence Act (H.R. 10538, led by Rep. Casar): no source found shows Johnson as a cosponsor, but the full cosponsor list on Congress.gov was not checked. No House letter about AI risk led by him was found (many-signer August and September 2026 letters not searched, per instructions). Not included: his 30 June 2026 hearing remarks on protecting creators in the age of AI (copyright and privacy, level D), seen only in a search summary and a press release title. Press release listing pages 0 to 5 on hankjohnson.house.gov were scanned for AI titles."
+  "notes": "Seven web searches ran; none was refused. Many results concerned Speaker Mike Johnson (R-LA), who dismissed catastrophic AI warnings; those are a different person and were excluded. A reviewer should decide the C versus D boundary on the 15 September 2026 statement: he names AI acting on its own (OpenAI agents hacking Hugging Face, an Anthropic model hacking an external system), then asks 'what happens when these same capabilities are in the hands of someone who intends harm?' (misuse, no catastrophic harm named) and calls for 'robust safety standards'. If judged D, the suggested grade becomes D. Ban Artificial Superintelligence Act (H.R. 10538, led by Rep. Casar): no source found shows Johnson as a cosponsor, but the full cosponsor list on Congress.gov was not checked. No House letter about AI risk led by him was found (many-signer August and September 2026 letters not searched, per instructions). Not included: his 30 June 2026 hearing remarks on protecting creators in the age of AI (copyright and privacy, level D), seen only in a search summary and a press release title. Press release listing pages 0 to 5 on hankjohnson.house.gov were scanned for AI titles. News sweep of 9 to 15 December 2026 (run 15 December 2026): 2 statements and 1 record item added."
 }

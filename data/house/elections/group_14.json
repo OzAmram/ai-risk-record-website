@@ -45,14 +45,14 @@
   {
    "state": "TN",
    "district": 4,
-   "winner": "",
-   "party": "",
-   "status": "uncalled",
+   "winner": "Victoria Broderick",
+   "party": "Democrat",
+   "status": "called",
    "sitting_bioguide": "",
-   "previous": "",
-   "background": "",
-   "source_label": "Tennessee Lookout / WSMV (race not called)",
-   "source_url": "https://www.wsmv.com/2026/11/04/how-democrat-victoria-broderick-overcame-redistricting-become-one-tennessees-new-us-representatives/"
+   "previous": "Defeated Republican Rep. Scott DesJarlais, who conceded on 16 November 2026; the Associated Press called the race on 24 November.",
+   "background": "Tech support worker and former chair of the Lincoln County Democratic Party.",
+   "source_label": "Roll Call, 24 Nov 2026",
+   "source_url": "https://rollcall.com/2026/11/24/victoria-broderick-democrat-scott-desjarlais-tennessee"
   },
   {
    "state": "TN",

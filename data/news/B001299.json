@@ -69,6 +69,21 @@
     "boundary"
    ],
    "reason": "He raises AI systems escaping containment as a threat to national security and public safety in general terms, with no catastrophic consequence named (ruling 4)."
+  },
+  {
+   "date": "2026-12-14",
+   "venue": "Senate press release (Kim office; Frontier Model Visibility Act co-lead)",
+   "quote": "America cannot afford to let the most powerful models become a black box to the federal government. President Trump needs the facts to protect our national security and stay ahead of communist China.",
+   "context": "Republican co-lead of the Frontier Model Visibility Act; relevant to lead 9 as a Republican backing frontier AI oversight.",
+   "source_label": "Kim Senate press release (14 Dec 2026)",
+   "url": "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/",
+   "level": "D",
+   "flags": [
+    "bill_or_action"
+   ],
+   "reason": "Supports frontier model oversight for national security and China competition; no catastrophic risk acknowledged.",
+   "read_at_source": true,
+   "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week4/dl_senate/kim_fmv.html"
   }
  ],
  "positions": {
@@ -146,9 +161,14 @@
    "Not a signer of the 23 September 2026 letter urging AI talks with China (his name is not on the verified list of signers).",
    "Van Hollen press release, 23 September 2026",
    "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-more-than-15-senate-democrats-push-trump-to-negotiate-ai-guardrails-with-xi"
+  ],
+  [
+   "14 Dec 2026: Republican co-lead of the Frontier Model Visibility Act with Sen. Andy Kim.",
+   "Kim Senate press release, 14 Dec 2026",
+   "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/"
   ]
  ],
  "suggested_grade": "B",
  "grade_reason": "His 13 May 2026 letter says in his own words that it is unresolved whether humans can keep powerful AI systems, including superintelligence, under control. This is a borderline B: he names loss of control but as an open question and never uses catastrophic or extinction language; a reviewer could reasonably choose C.",
- "notes": "Seven web searches ran (the six required plus one on the Ban Artificial Superintelligence Act); none was refused. The search restricted to banks.senate.gov returned unrelated results, so I instead read the site's own press release, 'in the news' and op-ed listings directly and opened the AI-related pages. All four quotes were checked by program as exact continuous passages of the press release pages. The grade B is a boundary call (see grade_reason). Left out: (1) A letter of about 5 June 2026 asking agencies to consider AI that can improve itself without human involvement; I found only paywalled or paraphrased reports (Bloomberg Government, https://news.bgov.com/artificial-intelligence/ai-oversight-should-keep-up-with-latest-models-gop-senator-says) and no primary text on his site, so no quote is included. (2) A 7 October 2026 letter to Hegseth and Vought on insider threats to AI systems, reported by Inside AI Policy and reposted on his site (https://www.banks.senate.gov/news/in-the-news/sen-banks-flags-insider-threats-to-pentagon-ai-systems-while-praising-efforts-to-deploy-the-technology/); it is about espionage, level D. (3) Remarks at the Hill and Valley Forum (24 March 2026) and a Breitbart event (26 March 2026) about winning the AI race with China; level D. (4) A Punchbowl News item (reposted on his site, 15 September 2026) says AI companies want the Banks-Schiff bill's antitrust protection in order to coordinate on slowing frontier AI; that is the reporter's description, not a statement by Banks, and his own release frames the bill as a defence against Chinese espionage. On the Ban Artificial Superintelligence Act: no source I found lists Banks as a co-sponsor (reports name only Sanders in the Senate), but I did not check Congress.gov. I could not open the letter PDFs (hosted on Dropbox); the quotes come from the full letter text reproduced in the press releases. The 13 May letter date is taken from the release ('Yesterday', published 14 May 2026) and the 5 August date likewise."
+ "notes": "Seven web searches ran (the six required plus one on the Ban Artificial Superintelligence Act); none was refused. The search restricted to banks.senate.gov returned unrelated results, so I instead read the site's own press release, 'in the news' and op-ed listings directly and opened the AI-related pages. All four quotes were checked by program as exact continuous passages of the press release pages. The grade B is a boundary call (see grade_reason). Left out: (1) A letter of about 5 June 2026 asking agencies to consider AI that can improve itself without human involvement; I found only paywalled or paraphrased reports (Bloomberg Government, https://news.bgov.com/artificial-intelligence/ai-oversight-should-keep-up-with-latest-models-gop-senator-says) and no primary text on his site, so no quote is included. (2) A 7 October 2026 letter to Hegseth and Vought on insider threats to AI systems, reported by Inside AI Policy and reposted on his site (https://www.banks.senate.gov/news/in-the-news/sen-banks-flags-insider-threats-to-pentagon-ai-systems-while-praising-efforts-to-deploy-the-technology/); it is about espionage, level D. (3) Remarks at the Hill and Valley Forum (24 March 2026) and a Breitbart event (26 March 2026) about winning the AI race with China; level D. (4) A Punchbowl News item (reposted on his site, 15 September 2026) says AI companies want the Banks-Schiff bill's antitrust protection in order to coordinate on slowing frontier AI; that is the reporter's description, not a statement by Banks, and his own release frames the bill as a defence against Chinese espionage. On the Ban Artificial Superintelligence Act: no source I found lists Banks as a co-sponsor (reports name only Sanders in the Senate), but I did not check Congress.gov. I could not open the letter PDFs (hosted on Dropbox); the quotes come from the full letter text reproduced in the press releases. The 13 May letter date is taken from the release ('Yesterday', published 14 May 2026) and the 5 August date likewise. News sweep of 9 to 15 December 2026 (run 15 December 2026): 1 statement and 1 record item added."
 }

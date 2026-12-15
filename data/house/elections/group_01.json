@@ -270,14 +270,14 @@
   {
    "state": "CA",
    "district": 23,
-   "winner": "",
-   "party": "",
-   "status": "uncalled",
-   "sitting_bioguide": "",
+   "winner": "Jay Obernolte",
+   "party": "Republican",
+   "status": "called",
+   "sitting_bioguide": "O000019",
    "previous": "",
    "background": "",
-   "source_label": "NBC Los Angeles House results map (NBC News Decision Desk)",
-   "source_url": "https://www.nbclosangeles.com/elections/california-house-2026-election-map/3965889/"
+   "source_label": "Fox News results page (AP call, 16 Nov 2026)",
+   "source_url": "https://www.foxnews.com/elections/2026/midterm-results/house"
   },
   {
    "state": "CA",

@@ -223,14 +223,14 @@
   {
    "state": "NC",
    "district": 5,
-   "winner": "",
-   "party": "",
-   "status": "uncalled",
+   "winner": "Chuck Hubbard",
+   "party": "Democrat",
+   "status": "called",
    "sitting_bioguide": "",
-   "previous": "",
-   "background": "",
-   "source_label": "WRAL after county canvass (Nov 13)",
-   "source_url": "https://www.wral.com/news/nccapitol/democrats-flip-nc-congressional-seats-november-2026/"
+   "previous": "Defeated Republican Rep. Virginia Foxx by 330 votes after a recount; Foxx conceded on 22 November 2026.",
+   "background": "Longtime journalist.",
+   "source_label": "WUNC (Associated Press), 22 Nov 2026",
+   "source_url": "https://www.wunc.org/politics/2026-11-22/chuck-hubbard-defeats-rep-virginia-foxx"
   },
   {
    "state": "NC",
@@ -247,14 +247,14 @@
   {
    "state": "NC",
    "district": 7,
-   "winner": "",
-   "party": "",
-   "status": "uncalled",
-   "sitting_bioguide": "",
+   "winner": "David Rouzer",
+   "party": "Republican",
+   "status": "called",
+   "sitting_bioguide": "R000603",
    "previous": "",
    "background": "",
-   "source_label": "WRAL after county canvass (Nov 13)",
-   "source_url": "https://www.wral.com/news/nccapitol/democrats-flip-nc-congressional-seats-november-2026/"
+   "source_label": "WECT, 16 Nov 2026",
+   "source_url": "https://www.wect.com/2026/11/16/hardy-concedes-us-house-district-7-race-rouzer/?outputType=amp"
   },
   {
    "state": "NC",
@@ -283,14 +283,14 @@
   {
    "state": "NC",
    "district": 10,
-   "winner": "",
-   "party": "",
-   "status": "uncalled",
-   "sitting_bioguide": "",
+   "winner": "Pat Harrigan",
+   "party": "Republican",
+   "status": "called",
+   "sitting_bioguide": "H001101",
    "previous": "",
    "background": "",
-   "source_label": "WRAL after county canvass (Nov 13)",
-   "source_url": "https://www.wral.com/news/nccapitol/democrats-flip-nc-congressional-seats-november-2026/"
+   "source_label": "Fox News results page (AP call, 20 Nov 2026)",
+   "source_url": "https://www.foxnews.com/elections/2026/midterm-results/house"
   },
   {
    "state": "NC",

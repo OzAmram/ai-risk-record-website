@@ -1,0 +1,27 @@
+{
+  "bioguide": "ELECT-LA-06-MIGUEZ",
+  "member": "Blake Miguez",
+  "searches": [
+    "Blake Miguez Louisiana 6th district congress artificial intelligence",
+    "\"Blake Miguez\" campaign website congress",
+    "\"Miguez\" Louisiana Senate AI bill OR \"data center\" OR \"artificial intelligence\"",
+    "\"Blake Miguez\" AI superintelligence OR extinction OR \"existential\"",
+    "\"Blake Miguez\" AI pause OR moratorium OR \"data centers\"",
+    "\"Blake Miguez\" China AI agreement OR treaty",
+    "\"Blake Miguez\" \"AI safety\""
+  ],
+  "statements": [],
+  "positions": {
+    "slowdown": {"value": "none", "note": "No statement found.", "sources": []},
+    "pause": {"value": "none", "note": "No statement found.", "sources": []},
+    "intl": {"value": "none", "note": "No statement found.", "sources": []},
+    "rsi": {"value": "none", "note": "No statement found.", "sources": []}
+  },
+  "record": [
+    ["Listed as a co-author (primary author Sen. Rick Edmonds) of Louisiana SB42 (2026 regular session), which prohibits using artificial intelligence to create child sexual abuse material; signed as Act 892. Not about catastrophic risk.", "Louisiana State Legislature bill page, SB42 2026 RS, signed 9 June 2026", "https://legis.la.gov/Legis/BillInfo.aspx?s=26RS&b=SB42"],
+    ["Listed as a co-author (primary author Sen. Heather Cloud) of Louisiana SB110 (2026 regular session), which prohibits using a child's image to train artificial intelligence to produce child sexual abuse material; signed as Act 211. Not about catastrophic risk.", "Louisiana State Legislature bill page, SB110 2026 RS, signed 14 May 2026", "https://legis.la.gov/Legis/BillInfo.aspx?s=26RS&b=SB110"]
+  ],
+  "suggested_grade": "none",
+  "grade_reason": "No statement by Blake Miguez about AI was found in 2025 or 2026. His only AI-related record is co-authorship of two 2026 Louisiana bills on AI-generated child sexual abuse material, which do not concern catastrophic risk.",
+  "notes": "7 web searches ran, none refused. Campaign site https://blakemiguez.com/ (opened by page fetch; direct download failed to connect) lists issues (corruption, affordability, jobs, border, energy, Second Amendment) and does not mention AI, data centers or China; its only tech item is 'Banned Big Tech money from our elections.' He did not answer the WWNO/WRKF 6th district questionnaire, which asked about AI regulation (https://www.wwno.org/2026-10-20/nov-3-election-guide-meet-the-6th-congressional-district-candidates, downloaded; he is listed among non-respondents). According to a web search result summary, the Louisiana Illuminator's 5 October 2026 article on candidates' AI views (https://lailluminator.com/2026/10/05/ai-apocalypse-most-louisiana-candidates-for-congress-stay-vague-on-regulation) says he declined to be interviewed; the article itself could not be opened (HTTP 403), so this is unverified. A WAFB profile of 25 November 2026 (https://www.wafb.com/2026/11/25/miguez-hopes-fight-corrupt-politicians-processed-foods-congress/) was downloaded and does not mention AI. The two state bills were checked on the Louisiana Legislature bill pages, which list him among the authors; these are co-authorships of child-protection bills, not statements, so they were put in record and do not affect the grade. A reviewer may prefer D rather than none on the strength of these bills. He was not in Congress, so he did not co-sponsor the Ban Artificial Superintelligence Act or sign the House letters. Search results about other people named Blake (Rep. Blake Moore, Blake Richards) were ignored."
+}

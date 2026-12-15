@@ -1,0 +1,72 @@
+{
+ "bioguide": "ELECT-LA-05-FIRMENT",
+ "member": "Gabe Firment",
+ "searches": [
+  "Gabe Firment Louisiana 5th district congress artificial intelligence",
+  "\"Gabe Firment\" campaign website congress",
+  "\"Firment\" Louisiana data center bill OR \"artificial intelligence\" legislature",
+  "\"Firment\" AI \"human existence\" OR superintelligence OR extinction",
+  "\"Gabe Firment\" AI pause OR moratorium OR \"data centers\"",
+  "\"Gabe Firment\" China AI agreement OR treaty",
+  "\"Gabe Firment\" \"AI safety\"",
+  "Firment AI \"human existence\" Louisiana Illuminator forum candidates"
+ ],
+ "statements": [
+  {
+   "date": "2026-10-05",
+   "venue": "Louisiana Illuminator article on candidates and AI regulation",
+   "quote": "We do need to have some safeguards in place to make sure there are no unintended consequences, but, no, I do not think AI is going to imperil human existence",
+   "context": "From an article on where Louisiana's candidates for Congress stand on regulating AI.",
+   "source_label": "Louisiana Illuminator, 5 Oct 2026",
+   "url": "https://lailluminator.com/2026/10/05/ai-apocalypse-most-louisiana-candidates-for-congress-stay-vague-on-regulation",
+   "level": "F",
+   "flags": [],
+   "reason": "Dismisses the idea that AI threatens human existence, while backing some safeguards.",
+   "read_at_source": false
+  },
+  {
+   "date": "2026-10-20",
+   "venue": "WWNO/WRKF candidate questionnaire (written answers), Louisiana 5th district primary",
+   "quote": "The federal government has an important role in addressing legitimate national concerns involving artificial intelligence, including national security, cybersecurity, fraud, exploitation of children, intellectual property, and protection of Americans' personal information.",
+   "context": "Answer to the question on federal regulation of AI; he goes on to oppose 'an enormous new federal bureaucracy' regulating AI applications and says America should not 'surrender that advantage to China'.",
+   "source_label": "WWNO/WRKF, Nov. 3 Election Guide: Meet the 5th Congressional District candidates, 20 October 2026",
+   "url": "https://www.wwno.org/2026-10-20/nov-3-election-guide-meet-the-5th-congressional-district-candidates",
+   "read_at_source": true,
+   "level": "D",
+   "flags": [],
+   "reason": "Names ordinary AI concerns (national security, cybersecurity, fraud, children, intellectual property, privacy) but no catastrophic risk; a general national security mention is D under ruling 4."
+  }
+ ],
+ "positions": {
+  "slowdown": {
+   "value": "none",
+   "note": "No statement found on slowing AI for safety reasons. His data center answers are about ratepayer costs, water, grid reliability and property rights.",
+   "sources": []
+  },
+  "pause": {
+   "value": "none",
+   "note": "No statement found.",
+   "sources": []
+  },
+  "intl": {
+   "value": "none",
+   "note": "No statement found on coordinating with China; he says America should lead in AI rather than 'surrender that advantage to China', which is competition, not coordination.",
+   "sources": []
+  },
+  "rsi": {
+   "value": "none",
+   "note": "No statement found.",
+   "sources": []
+  }
+ },
+ "record": [
+  [
+   "Listed as a co-author (not the primary author, who was Sen. Rick Edmonds) of Louisiana SB42 (2026 regular session), which prohibits using artificial intelligence to create child sexual abuse material; signed as Act 892. Not about catastrophic risk.",
+   "Louisiana State Legislature bill page, SB42 2026 RS, signed 9 June 2026",
+   "https://legis.la.gov/Legis/BillInfo.aspx?s=26RS&b=SB42"
+  ]
+ ],
+ "suggested_grade": "F",
+ "grade_reason": "He said he does not think AI is going to imperil human existence (Louisiana Illuminator, 5 October 2026), which dismisses catastrophic risk. The wording came from a web search summary because the page refuses automatic downloads; Oz confirmed the statement on 15 December 2026.",
+ "notes": "8 web searches ran, none refused. IMPORTANT FOR REVIEWER: a Louisiana Illuminator article of 5 October 2026, 'AI apocalypse? Most Louisiana candidates for Congress stay vague on regulation' (https://lailluminator.com/2026/10/05/ai-apocalypse-most-louisiana-candidates-for-congress-stay-vague-on-regulation), reportedly quotes him, according to a web search result summary, as saying: 'We do need to have some safeguards in place to make sure there are no unintended consequences, but, no, I do not think AI is going to imperil human existence'. I could NOT open the article: lailluminator.com and its News From the States mirror (newsfromthestates.com/node/430790) returned HTTP 403 / Cloudflare challenge to both page fetch and download; an attempt to check the Internet Archive was refused by the permission system and not pursued; the browser extension was not connected. So that wording is unverified and is left out of statements. If confirmed, it would be an F statement (dismissing extinction risk while backing some safeguards). The same summary says he was wary of holding AI companies legally liable for harm. The Illuminator's 30 September 2026 forum recap (https://lailluminator.com/2026/09/30/5th-district-forum/, also not openable) reportedly quotes him opposing the taking of private property to power data centers ('We do not need to be seizing property to benefit private businesses'); not about AI risk, and unverified. Campaign site https://www.firmentforcongress.com/ (Wix; only home and donate pages) was downloaded and contains no mention of AI or data centers. The WWNO questionnaire page was downloaded and the quote checked as an exact substring; its date is the publication date (answers were written earlier). His WWNO data center answer is about ratepayer costs, water and grid reliability (D, not included). He was not in Congress, so he did not co-sponsor the Ban Artificial Superintelligence Act or sign the House letters. No confusion with other people of the same name was found; all sources identify him as state Rep. Gabe Firment, R-Pollock. UPDATE 15 December 2026: Oz confirmed the Louisiana Illuminator statement; it was added as an F statement with the wording given in the search summary."
+}

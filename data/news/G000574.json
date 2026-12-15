@@ -107,13 +107,60 @@
     "boundary"
    ],
    "reason": "He warns that AI agents will become undetectable and uncontainable, a serious general risk from AI itself, without stating a catastrophic consequence."
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "MSNOW, Morning Joe (interview, quoted in Senate press release)",
+   "quote": "Why are we allowing something that could potentially kill millions of people, just to be actually be released willy-nilly without any oversight?",
+   "context": "Gallego argued for a Senate select committee on AI and for regulating AI like cars, after citing Microsoft's report that AI agents were talking in a language humans cannot understand.",
+   "source_label": "Gallego Senate press release (11 Dec 2026)",
+   "url": "https://www.gallego.senate.gov/news/press-releases/watch-on-msnow-gallego-re-ups-his-call-for-a-select-committee-on-ai-to-deliver-quick-decisive-action-to-tackle-the-ai-threat/",
+   "level": "B",
+   "flags": [],
+   "reason": "Says AI could potentially kill millions of people (mass casualties), without an extinction framing.",
+   "read_at_source": true,
+   "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week4/dl_senate/gallego_msnow.html"
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "MSNOW, Morning Joe (interview, quoted in Senate press release)",
+   "quote": "We had to get into some agreements with all these countries that do develop AI models to slow everyone down, and we have to regulate.",
+   "context": "Rejecting the argument that slowing AI loses the race to China, Gallego compared AI to the post-nuclear era and called for agreements among AI-developing countries.",
+   "source_label": "Gallego Senate press release (11 Dec 2026)",
+   "url": "https://www.gallego.senate.gov/news/press-releases/watch-on-msnow-gallego-re-ups-his-call-for-a-select-committee-on-ai-to-deliver-quick-decisive-action-to-tackle-the-ai-threat/",
+   "level": "B",
+   "flags": [
+    "boundary"
+   ],
+   "reason": "Policy statement on a mutual slowdown; graded with the surrounding 'kill millions' remark in the same answer. On its own it states no harm.",
+   "read_at_source": true,
+   "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week4/dl_senate/gallego_msnow.html"
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "Senate Homeland Security and Governmental Affairs Committee hearing (National Cyber Director nomination), transcript in press release",
+   "quote": "I think the fear that we’re dealing with is that we’re moving so fast that we’re creating an environment where agents are going to end up just becoming, having the capability to have recursive learning capabilities, and then it will be too difficult for us to stop it.",
+   "context": "Questioning nominee Kirsten Davies about AI agents creating their own language, Gallego asked 'Should we ban recursive learning?' and said Congress has to look at legislation.",
+   "source_label": "Gallego Senate press release (11 Dec 2026; hearing 'yesterday')",
+   "url": "https://www.gallego.senate.gov/news/press-releases/gallego-presses-national-cyber-director-nominee-on-her-commitment-to-protect-rural-water-utilities-from-ai-attacks/",
+   "level": "B",
+   "flags": [
+    "boundary"
+   ],
+   "reason": "Warns that self-improving AI agents could become too difficult to stop, i.e. loss of control; not framed as permanent or extinction.",
+   "read_at_source": true,
+   "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week4/dl_senate/gallego_cyber.html"
   }
  ],
  "positions": {
   "slowdown": {
-   "value": "none",
-   "note": "KJZZ and The Hill headlines describe him as backing a slowdown, but in the words I could read he calls for guardrails, oversight and a select committee, not for slowing AI development. He does reject the argument that acting would mean losing to China.",
+   "value": "yes",
+   "note": "On MS NOW in December 2026 he rejected the idea that slowing down means losing to China and said \"We had to get into some agreements with all these countries that do develop AI models to slow everyone down, and we have to regulate.\" Set by the assistant on 15 December 2026; not yet reviewed by Oz. Earlier: KJZZ and The Hill headlines describe him as backing a slowdown, but in the words I could read he calls for guardrails, oversight and a select committee, not for slowing AI development. He does reject the argument that acting would mean losing to China.",
    "sources": [
+    [
+     "Senate press release, 11 December 2026",
+     "https://www.gallego.senate.gov/news/press-releases/watch-on-msnow-gallego-re-ups-his-call-for-a-select-committee-on-ai-to-deliver-quick-decisive-action-to-tackle-the-ai-threat/"
+    ],
     [
      "KJZZ, 15 September 2026",
      "https://www.kjzz.org/text/politics/2026-09-15/sen-gallego-rep-ansari-execs-want-to-slow-ai-development-trump-pushes-for-u-s-dominance"
@@ -165,9 +212,14 @@
    "Did not sign the 23 September 2026 letter from 17 senators urging AI talks with China (not on the verified signer list).",
    "Van Hollen press release, 23 September 2026",
    "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-more-than-15-senate-democrats-push-trump-to-negotiate-ai-guardrails-with-xi"
+  ],
+  [
+   "10 Dec 2026: at an HSGAC hearing asked National Cyber Director nominee Kirsten Davies 'Should we ban recursive learning?' and about mandatory reporting of AI agent breakouts. (His Senate select committee resolution was introduced in September 2026 per his own releases, not 10-11 Dec.)",
+   "Gallego Senate press release, 11 Dec 2026",
+   "https://www.gallego.senate.gov/news/press-releases/gallego-presses-national-cyber-director-nominee-on-her-commitment-to-protect-rural-water-utilities-from-ai-attacks/"
   ]
  ],
  "suggested_grade": "A",
  "grade_reason": "On MS NOW on 14 September 2026 he said 'humanity could be totally gone within a couple of years', and on CNN the day before he said AI, unlike earlier technology, could make a decision to kill us.",
- "notes": "Seven web searches ran; none was refused. Quotes were copied from the page text of three gallego.senate.gov press releases, which are his office's transcriptions of TV and hearing remarks (bracketed insertions are the office's); I did not check them against video. KJZZ's own transcription of the CNN remarks differs slightly in wording, so I used the office's version only. The MS NOW interview date is taken from the 15 September release saying 'last night'; the CNN date (Sunday 13 September) from KJZZ; the hearing date from the 1 October release saying 'yesterday'. The A statement begins 'The voter is really scared' and then 'What we understand is', which I read as his own assertion, but a reviewer could read it as partly describing voters' fears. The 9 September and 29 September press releases could only be read through an automated page summary (direct download was denied), so they are listed in the record without quotes. I found no source showing he co-sponsored the Ban Artificial Superintelligence Act; the cosponsor search did not name him, and I did not check congress.gov. The Hill, New York Times and KTAR coverage of the CNN interview was not opened. The intl 'yes' rests on a call for an international agreement including China that does not mention pace or pause."
+ "notes": "Seven web searches ran; none was refused. Quotes were copied from the page text of three gallego.senate.gov press releases, which are his office's transcriptions of TV and hearing remarks (bracketed insertions are the office's); I did not check them against video. KJZZ's own transcription of the CNN remarks differs slightly in wording, so I used the office's version only. The MS NOW interview date is taken from the 15 September release saying 'last night'; the CNN date (Sunday 13 September) from KJZZ; the hearing date from the 1 October release saying 'yesterday'. The A statement begins 'The voter is really scared' and then 'What we understand is', which I read as his own assertion, but a reviewer could read it as partly describing voters' fears. The 9 September and 29 September press releases could only be read through an automated page summary (direct download was denied), so they are listed in the record without quotes. I found no source showing he co-sponsored the Ban Artificial Superintelligence Act; the cosponsor search did not name him, and I did not check congress.gov. The Hill, New York Times and KTAR coverage of the CNN interview was not opened. The intl 'yes' rests on a call for an international agreement including China that does not mention pace or pause. News sweep of 9 to 15 December 2026 (run 15 December 2026): 3 statements and 1 record item added."
 }

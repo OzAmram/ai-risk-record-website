@@ -55,6 +55,20 @@
     "boundary"
    ],
    "reason": "The post calls for a pause and a superintelligence ban but does not itself state a catastrophic risk; included as strong position evidence."
+  },
+  {
+   "date": "2026-12-14",
+   "venue": "Press release introducing the International AI Safety Act (co-lead)",
+   "quote": "As this technology continues to rapidly advance, we must strengthen safety guardrails to keep pace and prevent its development from posing an existential threat to humanity,",
+   "context": "Ansari is a co-lead of the bipartisan International AI Safety Act seeking US-China coordination on frontier AI safety; she adds that this means diplomatically engaging with China and international standards bodies.",
+   "source_label": "Rep. Yassamin Ansari press release, 14 December 2026 (same quote in Liccardo's release)",
+   "url": "https://ansari.house.gov/media/press-releases/rep-ansari-and-bipartisan-coalition-introduce-the-international-ai-safety-act",
+   "level": "A",
+   "flags": [
+    "bill_or_action"
+   ],
+   "reason": "Explicitly names an existential threat to humanity from AI development.",
+   "read_at_source": true
   }
  ],
  "positions": {
@@ -121,9 +135,14 @@
    "Reported as one of the original lawmakers who introduced the Ban Artificial Superintelligence Act of 2026 (H.R. 10538, led by Rep. Casar, introduced 24 September 2026); not confirmed on congress.gov.",
    "The Standard, 2026-11-06",
    "https://www.thestandard.com.hk/world/article/347702/Democrat-calls-for-AI-development-pause-and-superintelligence-ban"
+  ],
+  [
+   "International AI Safety Act introduced 14 December 2026 by Reps. Liccardo, Kiley, Moran and Ansari: directs the State Department to pursue verifiable US-China AI safety safeguards focused on loss of control and alignment failures, CBRN threats and major cyber risks; creates a US-China AI 'red phone'; authorizes $20 million for CAISI to build common testing standards; allows registered US experts to work with Chinese counterparts. Bill number not found.",
+   "Rep. Liccardo press release, 14 December 2026",
+   "https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act"
   ]
  ],
  "suggested_grade": "B",
  "grade_reason": "In 2026 she led a letter warning that uncontrollable frontier AI could have catastrophic results and said at a press conference that superintelligence could harm all of us, both catastrophic risk from AI itself (B). No dismissive statement found.",
- "notes": "Eight web searches ran, none refused. The letter PDF (https://ansari.house.gov/imo/media/doc/ansari_ai_letter_to_trump.pdf) is image-based and could not be read as text, but the full letter is reproduced in the press release, which was read. The letter is not one of the centrally checked House letters (it is her own, 17 September, 44 co-signers). The date of the X post is from Crypto Briefing and a search summary (4 November 2026); The Standard does not date it; the post itself was not opened (X not searched). Co-sponsorship of H.R. 10538 is only from The Standard ('among the original lawmakers who introduced') and FourWeekMBA; congress.gov returned 403 and Rep. Casar's release lists no co-sponsors. Left out: Crypto Briefing and Cryptopolitan summaries of the same press conference and post (Cryptopolitan returned 403). Also in the letter: 'the race ... risks ... the spread of supercharged disease, dangerous military miscalculations, and other potentially devastating impacts for humanity' (passage over 300 characters, so not used as a quote). A House hearing listing (June 2025) names her as a member present; not reviewed."
+ "notes": "Eight web searches ran, none refused. The letter PDF (https://ansari.house.gov/imo/media/doc/ansari_ai_letter_to_trump.pdf) is image-based and could not be read as text, but the full letter is reproduced in the press release, which was read. The letter is not one of the centrally checked House letters (it is her own, 17 September, 44 co-signers). The date of the X post is from Crypto Briefing and a search summary (4 November 2026); The Standard does not date it; the post itself was not opened (X not searched). Co-sponsorship of H.R. 10538 is only from The Standard ('among the original lawmakers who introduced') and FourWeekMBA; congress.gov returned 403 and Rep. Casar's release lists no co-sponsors. Left out: Crypto Briefing and Cryptopolitan summaries of the same press conference and post (Cryptopolitan returned 403). Also in the letter: 'the race ... risks ... the spread of supercharged disease, dangerous military miscalculations, and other potentially devastating impacts for humanity' (passage over 300 characters, so not used as a quote). A House hearing listing (June 2025) names her as a member present; not reviewed. News sweep of 9 to 15 December 2026 (run 15 December 2026): 1 statement and 1 record item added."
 }

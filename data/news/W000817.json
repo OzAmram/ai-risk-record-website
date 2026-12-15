@@ -122,6 +122,45 @@
     "boundary"
    ],
    "reason": "She refers to dangerous uses of advanced AI in general terms without naming a harm; it sits between general acknowledgment and no acknowledgment."
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "Speech at the Council on Foreign Relations (remarks as prepared for delivery)",
+   "quote": "Even if we stop the most advanced chips from going to China, current AI models have the potential to cause catastrophic harm.",
+   "context": "Third plank of Warren's international AI strategy: use diplomatic and economic power to get other countries to adopt high AI safety standards.",
+   "source_label": "Warren Senate press release (9 Dec 2026)",
+   "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-outlines-path-forward-on-ai-in-speech-at-council-on-foreign-relations/",
+   "level": "B",
+   "flags": [],
+   "reason": "States in her own words that current AI models could cause catastrophic harm, naming dangerous weapons and cyberattacks.",
+   "read_at_source": true,
+   "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week4/dl_senate/warren_cfr.html"
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "Speech at the Council on Foreign Relations (remarks as prepared for delivery)",
+   "quote": "Today, America and China have a shared interest in ensuring the most powerful AI systems don’t spiral out of control and do incalculable damage to both countries.",
+   "context": "Warren cited Cold War arms control with the Soviet Union as precedent for AI safeguards negotiated with China.",
+   "source_label": "Warren Senate press release (9 Dec 2026)",
+   "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-outlines-path-forward-on-ai-in-speech-at-council-on-foreign-relations/",
+   "level": "B",
+   "flags": [],
+   "reason": "Names loss of control of the most powerful AI systems and incalculable damage as a shared US-China risk.",
+   "read_at_source": true,
+   "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week4/dl_senate/warren_cfr.html"
+  },
+  {
+   "date": "2026-12-09",
+   "venue": "Speech at the Council on Foreign Relations (remarks as prepared for delivery)",
+   "quote": "Ban the reckless development of self-improving frontier models that could spiral out of control.",
+   "context": "Part of her domestic safety roadmap, right after 'Earlier this year I called for a pause on frontier AI development to get these risks under control.'",
+   "source_label": "Warren Senate press release (9 Dec 2026)",
+   "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-outlines-path-forward-on-ai-in-speech-at-council-on-foreign-relations/",
+   "level": "B",
+   "flags": [],
+   "reason": "Calls for a ban on self-improving models because they could spiral out of control (loss of control).",
+   "read_at_source": true,
+   "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week4/dl_senate/warren_cfr.html"
   }
  ],
  "positions": {
@@ -164,9 +203,14 @@
    ]
   },
   "rsi": {
-   "value": "none",
-   "note": "No statement found for or against a ban on self-improving AI. Her Anthropic letter quotes the company's warning about recursive self-improvement but does not call for a ban.",
-   "sources": []
+   "value": "yes",
+   "note": "In a speech at the Council on Foreign Relations on 9 December 2026 she listed among her proposals: \"Ban the reckless development of self-improving frontier models that could spiral out of control.\" Set by the assistant on 15 December 2026; not yet reviewed by Oz.",
+   "sources": [
+    [
+     "Senate press release, 9 December 2026",
+     "https://www.warren.senate.gov/newsroom/press-releases/warren-outlines-path-forward-on-ai-in-speech-at-council-on-foreign-relations/"
+    ]
+   ]
   }
  },
  "record": [
@@ -198,5 +242,5 @@
  ],
  "suggested_grade": "A",
  "grade_reason": "The strongest evidence is the 23 September 2026 letter she co-signed, which calls the stakes of AI existential and a threat to humanity, and her own 27 October 2026 letter to Anthropic, which says she is deeply troubled by the company's disclosed \"risks to humanity\". Her own stand-alone statements (the pause statement and press conference) are level C, so a reviewer who discounts co-signed and relayed wording might settle on B.",
- "notes": "Seven web searches ran, none refused; all source pages were then opened directly and every quote was checked by program as an exact continuous passage of the downloaded page. Quotes from the Anthropic letter come from text extracted from the PDF, with line breaks replaced by spaces. Two quotes (second co-signed letter quote and the 22 September letter quote) are the ends of longer sentences, cut only to fit 300 characters. The Fox News article is dated 5 October 2026 and does not give the day Warren spoke or the exact question, so the statement date is the article date. Ban Artificial Superintelligence Act: I found no source listing Warren as a co-sponsor; search-result summaries of an Axios article of 16 September 2026 (https://www.axios.com/2026/09/16/warren-ai-pause, which I could not open: error 403) say she backed a pause but stopped short of endorsing a superintelligence ban. That is a paraphrase, so it is not in statements. Not opened, seen only in search results: a CNBC interview reported by Stocktwits in which she called for a national moratorium on AI data centers until they cover their full costs (cost-motivated, so not counted as a slowdown); a November 2025 letter with Sen. Markey opposing a federal moratorium on state AI regulation; a TIME op-ed on taxing AI; an April 2026 speech on financial risks of an AI crash. These are outside the catastrophic-risk scope (level D) and were left out. The search concentrated on 2026; 2025 material found was about competition, chip exports and state regulation only."
+ "notes": "Seven web searches ran, none refused; all source pages were then opened directly and every quote was checked by program as an exact continuous passage of the downloaded page. Quotes from the Anthropic letter come from text extracted from the PDF, with line breaks replaced by spaces. Two quotes (second co-signed letter quote and the 22 September letter quote) are the ends of longer sentences, cut only to fit 300 characters. The Fox News article is dated 5 October 2026 and does not give the day Warren spoke or the exact question, so the statement date is the article date. Ban Artificial Superintelligence Act: I found no source listing Warren as a co-sponsor; search-result summaries of an Axios article of 16 September 2026 (https://www.axios.com/2026/09/16/warren-ai-pause, which I could not open: error 403) say she backed a pause but stopped short of endorsing a superintelligence ban. That is a paraphrase, so it is not in statements. Not opened, seen only in search results: a CNBC interview reported by Stocktwits in which she called for a national moratorium on AI data centers until they cover their full costs (cost-motivated, so not counted as a slowdown); a November 2025 letter with Sen. Markey opposing a federal moratorium on state AI regulation; a TIME op-ed on taxing AI; an April 2026 speech on financial risks of an AI crash. These are outside the catastrophic-risk scope (level D) and were left out. The search concentrated on 2026; 2025 material found was about competition, chip exports and state regulation only. News sweep of 9 to 15 December 2026 (run 15 December 2026): 3 statements and 0 record items added."
 }
