@@ -198,7 +198,6 @@ S001215,Haley M. Stevens,house,Democrat,MI,RepHaleyStevens,1076161611033968640,o
 T000488,Shri Thanedar,house,Democrat,MI,RepShriThanedar,1610719275265802253,official,h2
 F000475,Brad Finstad,house,Republican,MN,RepFinstad,1563316176717246464,official,h2
 C001119,Angie Craig,house,Democrat,MN,RepAngieCraig,1080222360643485698,official,h2
-M001234,Kelly Morrison,house,Democrat,MN,KellyMorrisonMN,1863695408653889536,official,h2
 M001143,Betty McCollum,house,Democrat,MN,BettyMcCollum04,516880804,official,h2
 O000173,Ilhan Omar,house,Democrat,MN,Ilhan,1082334352711790593,official,h2
 F000470,Michelle Fischbach,house,Republican,MN,RepFischbach,1344375287484723205,official,h2
@@ -686,7 +685,6 @@ T000481,Rashida Tlaib,house,Democrat,MI,RashidaTlaib,435331179,campaign,h4
 T000488,Shri Thanedar,house,Democrat,MI,ShriThanedar,2965326656,campaign,h4
 F000475,Brad Finstad,house,Republican,MN,BradFinstad,3221588438,campaign,h4
 C001119,Angie Craig,house,Democrat,MN,AngieCraigMN,411861905,campaign,h4
-M001234,Kelly Morrison,house,Democrat,MN,Morrison4MN,988135719951626240,campaign,h4
 M001143,Betty McCollum,house,Democrat,MN,VoteBetty,164414525,campaign,h4
 O000173,Ilhan Omar,house,Democrat,MN,IlhanMN,783792992,campaign,h4
 F000470,Michelle Fischbach,house,Republican,MN,FischbachMN7,1159929043816460288,campaign,h4
@@ -846,3 +844,8 @@ G000576,Glenn Grothman,house,Republican,WI,GrothmanforWI,2432952828,campaign,h4
 W000829,Tony Wied,house,Republican,WI,TonyWied,1729229709630717952,campaign,h4
 M001235,Riley M. Moore,house,Republican,WV,RileyMooreWV,1346883186,campaign,h4
 O000172,Alexandria Ocasio-Cortez,house,Democrat,NY,TeamAOC,1375260909162139651,campaign,h4
+ELECT-MN-01-JOHNSON,Jake Johnson,house,Democrat,MN,JakeJohnsonMN,1907845776921022464,campaign,h5
+ELECT-LA-05-FIRMENT,Gabe Firment,house,Republican,LA,FirmentGabe,1001831097355980801,official,h5
+ELECT-LA-06-MIGUEZ,Blake Miguez,house,Republican,LA,BlakeMiguezLA,1347682759,campaign,h5
+ELECT-NC-05-HUBBARD,Chuck Hubbard,house,Democrat,NC,ChuckHubbardNC,1684027385211920384,campaign,h5
+ELECT-TN-04-BRODERICK,Victoria Broderick,house,Democrat,TN,Victoria4Tn,1770435347626995712,campaign,h5

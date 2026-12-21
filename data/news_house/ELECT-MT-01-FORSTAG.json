@@ -34,16 +34,62 @@
       "level": "D",
       "flags": [],
       "reason": "Concentration of power, privacy, children and the economy are outside this project's scope, so this passage alone is D."
+    },
+    {
+      "date": "2026-12-17",
+      "venue": "TV interview (NBC Montana), quoted in article",
+      "quote": "Absolutely we are hearing from the actual executives at this country just in their public statements that there is a 10% risk of catastrophic outcomes for all of humanity.",
+      "context": "NBC Montana asked Forstag whether he views AI \"as much of a threat as a nuclear bomb.\" The same article calls AI his \"single-most existential issue\" and, in the reporter's words only, says he \"called for a pause and bans on systems that can repeatedly improve themselves and on AI that surpasses human intelligence.\"",
+      "source_label": "NBC Montana, 17 Dec 2026: Forstag calls AI 'single-most existential issue'",
+      "url": "https://nbcmontana.com/news/local/forstag-calls-ai-single-most-existential-issue-outlines-priorities-in-washington",
+      "level": "A",
+      "flags": [
+        "relayed_warning"
+      ],
+      "reason": "Endorses (\"Absolutely\") executives' warning of catastrophic outcomes for all of humanity, which is a threat to humanity, so A by rulings 1 and 2.",
+      "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week5/dl_house/nbcmt_forstag.html",
+      "read_at_source": true
     }
   ],
   "positions": {
-    "slowdown": {"value": "none", "note": "His platform calls for strict federal requirements on new data centers (own power supply, water-efficient cooling, local union labor), motivated by power bills, water and labor, not by risk from AI itself, so this is not a slowdown position.", "sources": [["Sam for Montana campaign site, Policies page", "https://samformontana.com/policies/"]]},
-    "pause": {"value": "none", "note": "No statement found on pausing frontier AI development.", "sources": []},
-    "intl": {"value": "none", "note": "No statement found on coordinating with China on the pace of AI development.", "sources": []},
-    "rsi": {"value": "none", "note": "No statement found on banning self-improving AI.", "sources": []}
+    "slowdown": {
+      "value": "yes",
+      "note": "A call to pause AI counts as Yes here. NBC Montana reported on 17 December 2026 that he \"called for a pause and bans on systems that can repeatedly improve themselves and on AI that surpasses human intelligence.\" Those are the reporter's words; Oz confirmed from the video on the page on 21 December 2026 that he said so himself.",
+      "sources": [
+        [
+          "NBC Montana, 17 December 2026",
+          "https://nbcmontana.com/news/local/forstag-calls-ai-single-most-existential-issue-outlines-priorities-in-washington"
+        ]
+      ]
+    },
+    "pause": {
+      "value": "yes",
+      "note": "NBC Montana reported on 17 December 2026 that he \"called for a pause and bans on systems that can repeatedly improve themselves and on AI that surpasses human intelligence.\" Those are the reporter's words; Oz confirmed from the video on the page on 21 December 2026 that he said so himself.",
+      "sources": [
+        [
+          "NBC Montana, 17 December 2026",
+          "https://nbcmontana.com/news/local/forstag-calls-ai-single-most-existential-issue-outlines-priorities-in-washington"
+        ]
+      ]
+    },
+    "intl": {
+      "value": "none",
+      "note": "No statement found on coordinating with China on the pace of AI development.",
+      "sources": []
+    },
+    "rsi": {
+      "value": "yes",
+      "note": "NBC Montana reported on 17 December 2026 that he \"called for a pause and bans on systems that can repeatedly improve themselves and on AI that surpasses human intelligence.\" Those are the reporter's words; Oz confirmed from the video on the page on 21 December 2026 that he said so himself.",
+      "sources": [
+        [
+          "NBC Montana, 17 December 2026",
+          "https://nbcmontana.com/news/local/forstag-calls-ai-single-most-existential-issue-outlines-priorities-in-washington"
+        ]
+      ]
+    }
   },
   "record": [],
   "suggested_grade": "A",
   "grade_reason": "His 2026 campaign platform says AI has the potential to pose an existential risk to humanity itself and calls for strict federal oversight of such technologies; no dismissive statement was found.",
-  "notes": "Seven web searches ran; none was refused. Searches returned no news reports, interviews or debate remarks by Forstag on AI; the only material found is his campaign platform, read directly at https://samformontana.com/policies/ (raw HTML downloaded and the quotes checked character for character). The platform is undated per section: the page's metadata gives datePublished 2026-02-17 and dateModified 2026-10-09, so the date used is the last-modified date and the text may have been written earlier in 2026; either way it is a 2026 statement. A second bullet on the same page reads 'Strict Federal Oversight of technologies with the potential to pose an existential risk to our economy and to humanity.' (not listed separately, as it repeats the first). Reviewer judgement: the wording is hedged ('has the potential to pose') and pairs humanity with 'our economy'; I graded A under ruling 1 (threat to humanity), but B or a boundary flag is arguable. He holds no office yet, so he did not sponsor the Ban Artificial Superintelligence Act and no source shows he endorsed it. A PulseAugur aggregator page (https://pulseaugur.com/cluster/39163) said Forstag faced scrutiny over his stance on Montana AI data centers, but it returned HTTP 403 and was not used. No search was restricted to an official site because he has no house.gov site; the campaign site was opened directly instead."
+  "notes": "Seven web searches ran; none was refused. Searches returned no news reports, interviews or debate remarks by Forstag on AI; the only material found is his campaign platform, read directly at https://samformontana.com/policies/ (raw HTML downloaded and the quotes checked character for character). The platform is undated per section: the page's metadata gives datePublished 2026-02-17 and dateModified 2026-10-09, so the date used is the last-modified date and the text may have been written earlier in 2026; either way it is a 2026 statement. A second bullet on the same page reads 'Strict Federal Oversight of technologies with the potential to pose an existential risk to our economy and to humanity.' (not listed separately, as it repeats the first). Reviewer judgement: the wording is hedged ('has the potential to pose') and pairs humanity with 'our economy'; I graded A under ruling 1 (threat to humanity), but B or a boundary flag is arguable. He holds no office yet, so he did not sponsor the Ban Artificial Superintelligence Act and no source shows he endorsed it. A PulseAugur aggregator page (https://pulseaugur.com/cluster/39163) said Forstag faced scrutiny over his stance on Montana AI data centers, but it returned HTTP 403 and was not used. No search was restricted to an official site because he has no house.gov site; the campaign site was opened directly instead. News sweep of 15 to 21 December 2026 (run 21 December 2026): 1 statement and 0 record items added."
 }

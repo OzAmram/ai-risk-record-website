@@ -67,6 +67,23 @@
     "boundary"
    ],
    "reason": "His own quoted words speak only of \"serious harm\" in general terms; the catastrophic-risk wording is in the release's headline and description of the proposal, not in his quote."
+  },
+  {
+   "date": "2026-12-16",
+   "venue": "Letter to OpenAI's Sam Altman and Greg Brockman (with Sen. Welch)",
+   "quote": "Grant regulators the power to pause public release for any models that could pose catastrophic risks without necessary safeguards",
+   "context": "Letter urging OpenAI leaders to back the Welch-Bennet AI Regulator Act after they called for a new federal AI agency.",
+   "source_label": "Senator Welch press release with full letter text, 16 Dec 2026",
+   "url": "https://www.welch.senate.gov/welch-bennet-urge-openai-leadership-to-support-their-landmark-bill-to-create-a-new-agency-regulating-big-tech/",
+   "level": "B",
+   "flags": [
+    "cosigned_letter",
+    "bill_or_action",
+    "boundary"
+   ],
+   "reason": "Same co-signed letter as Welch; says frontier models could pose catastrophic risks without naming a specific catastrophe, so B/C boundary.",
+   "read_at_source": true,
+   "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week5/dl_senate/welch_openai.html"
   }
  ],
  "positions": {
@@ -134,9 +151,14 @@
    "Joined Sen. Schatz and colleagues in a letter pressing Meta on children's use of AI chatbots (page title only; not opened).",
    "Bennet Senate press release, 2025-08-20",
    "https://www.bennet.senate.gov/2025/08/20/bennet-schatz-colleagues-press-meta-for-safeguards-around-childrens-engagement-with-ai-chatbots"
+  ],
+  [
+   "On 16 December 2026 Bennet and Welch wrote to OpenAI's Sam Altman and Greg Brockman urging them to support the AI Regulator Act, which would create a commission able to require pre-certification of frontier models and pause the public release of models that could pose catastrophic risks.",
+   "Senator Welch press release, 16 Dec 2026",
+   "https://www.welch.senate.gov/welch-bennet-urge-openai-leadership-to-support-their-landmark-bill-to-create-a-new-agency-regulating-big-tech/"
   ]
  ],
  "suggested_grade": "A",
  "grade_reason": "In two September 2026 interviews, reproduced on his own Senate site, he said AI models could threaten the extinction of humanity and that warnings that humanity could be destroyed by AI must be heeded.",
- "notes": "Seven web searches ran, none refused. Both A quotes come from interview excerpts on Bennet's own Senate press release of 25 Sep 2026, which I read in full; I did not view the CNN or Bloomberg video. The quotes use the release's punctuation (curly apostrophes) and its transcription, including \"find these guys\" (probably \"fine\"). The CNN interview is dated 2026-09-24 because the 25 Sep release says \"last night\". The Bloomberg interview date is not given on the release (only \"this week\"); 2026-09-25 is the release date, so the interview was on or shortly before it. Not on the verified signer list of the 23 Sep 2026 China letter. No source found showing he co-sponsored the Ban Artificial Superintelligence Act (reported sponsors are Sanders and Casar); the congress.gov cosponsor page could not be opened (403), so co-sponsorship is unconfirmed either way. The Axios Denver article of 17 Sep 2026 could not be opened (403); a search summary attributed to him the words \"Congress will never be able to move fast enough\", left out as unverified and not about catastrophic risk. Colorado Politics (1 Nov 2026) mentions his vote on the Ratepayer Protection Act, with no quote from him. The 16 Dec 2025 statement on the state-law executive order and the China chip-export statements are level D and were left out of statements. The slowdown value of \"mixed\" is a judgment call explained in its note."
+ "notes": "Seven web searches ran, none refused. Both A quotes come from interview excerpts on Bennet's own Senate press release of 25 Sep 2026, which I read in full; I did not view the CNN or Bloomberg video. The quotes use the release's punctuation (curly apostrophes) and its transcription, including \"find these guys\" (probably \"fine\"). The CNN interview is dated 2026-09-24 because the 25 Sep release says \"last night\". The Bloomberg interview date is not given on the release (only \"this week\"); 2026-09-25 is the release date, so the interview was on or shortly before it. Not on the verified signer list of the 23 Sep 2026 China letter. No source found showing he co-sponsored the Ban Artificial Superintelligence Act (reported sponsors are Sanders and Casar); the congress.gov cosponsor page could not be opened (403), so co-sponsorship is unconfirmed either way. The Axios Denver article of 17 Sep 2026 could not be opened (403); a search summary attributed to him the words \"Congress will never be able to move fast enough\", left out as unverified and not about catastrophic risk. Colorado Politics (1 Nov 2026) mentions his vote on the Ratepayer Protection Act, with no quote from him. The 16 Dec 2025 statement on the state-law executive order and the China chip-export statements are level D and were left out of statements. The slowdown value of \"mixed\" is a judgment call explained in its note. News sweep of 15 to 21 December 2026 (run 21 December 2026): 1 statement and 1 record item added."
 }

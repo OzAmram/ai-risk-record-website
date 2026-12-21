@@ -73,6 +73,21 @@
    "reason": "Mentions AI safety and lack of guardrails, no catastrophic risk named.",
    "read_at_source": true,
    "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week4/dl_senate/slotkin_wtas.html"
+  },
+  {
+   "date": "2026-12-16",
+   "venue": "Press release",
+   "quote": "With AI, we need independent examiners who identify risks, real consequences for companies that cut corners, and an emergency brake when a model poses a serious threat. That's how we protect Americans before a near miss becomes a disaster",
+   "context": "Kelly introducing the AI Risk Assessment and Safety Act, Independent AI Examiner Act and Defense AI Accountability Act.",
+   "source_label": "Senator Kelly press release, 16 Dec 2026",
+   "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+   "level": "C",
+   "flags": [
+    "bill_or_action"
+   ],
+   "reason": "Acknowledges that advanced models can pose a serious threat and a disaster in general terms, without naming a catastrophic harm.",
+   "read_at_source": true,
+   "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week5/dl_senate/kelly_pr.html"
   }
  ],
  "positions": {
@@ -142,9 +157,14 @@
    "Ban Artificial Superintelligence Act: the Sanders press releases (3 and 23 Sep 2026) name no Senate co-sponsors, and Semafor reported only that Kelly planned his own separate AI bill; no source shows him co-sponsoring.",
    "Semafor, 23 Sep 2026",
    "https://www.semafor.com/article/09/23/2026/progressive-democrats-push-superintelligence-ban"
+  ],
+  [
+   "On 16 December 2026 Kelly introduced the AI Risk Assessment and Safety Act, the Independent AI Examiner Act and the Defense AI Accountability Act, which would place federal examiners in frontier AI companies with an 'emergency brake' to pause the testing or internal use of models found to pose imminent safety risks.",
+   "Senator Kelly press release, 16 Dec 2026",
+   "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/"
   ]
  ],
  "suggested_grade": "A",
  "grade_reason": "In a 22 September 2026 floor speech he cited warnings that AI is becoming a threat to humanity's very survival and treated them as a blaring alarm that Congress must answer. This rests on reading the passage as an endorsed relayed warning; if not, his record supports C.",
- "notes": "Web search was rate-limited for most of the run: only five searches returned results, so the brief's separate searches on extinction or existential risk and on the China letter signers did not complete; I compensated by reading every AI-related entry in the kelly.senate.gov press release sitemap for 2025-2026 directly. The A statement is a boundary case: the threat-to-humanity wording is attributed to engineers, researchers and company heads, and the excerpt in the press release follows an ellipsis; the full floor remarks (linked from the release on box.com) were not opened and should be checked. The CNN quote is dated by the press release (23 Sep 2026); the interview may have aired the evening before. In the same answer he said he wants guardrails 'so we don't have a catastrophic outcome', right after talking about job loss. A Oneindia video page (25 Sep 2026) is headlined with the words 'Will Kill Us All' and paraphrases Kelly as saying AI could become a threat to humanity; I found no source attributing those headline words to him, so they are left out. ABC15 (16-17 Sep 2026) asked him about a poll on AI destroying humanity; his quoted answers ('We have to be able to mitigate for bad outcomes before they actually happen') do not name a catastrophic risk and were left out as level D, as were his many remarks on jobs, data centers, seniors, military use and competition with China. 23 September 2026 China letter: the only coverage I could open (NBC Montana syndication of a Politico report) names Van Hollen as lead and no other signers; no release about it appears in the Kelly press release sitemap, which suggests but does not prove he did not sign. The 3 Aug 2026 letter date comes from the letter PDF; the press release is dated 4 Aug 2026. News sweep of 9 to 15 December 2026 (run 15 December 2026): 1 statement and 0 record items added."
+ "notes": "Web search was rate-limited for most of the run: only five searches returned results, so the brief's separate searches on extinction or existential risk and on the China letter signers did not complete; I compensated by reading every AI-related entry in the kelly.senate.gov press release sitemap for 2025-2026 directly. The A statement is a boundary case: the threat-to-humanity wording is attributed to engineers, researchers and company heads, and the excerpt in the press release follows an ellipsis; the full floor remarks (linked from the release on box.com) were not opened and should be checked. The CNN quote is dated by the press release (23 Sep 2026); the interview may have aired the evening before. In the same answer he said he wants guardrails 'so we don't have a catastrophic outcome', right after talking about job loss. A Oneindia video page (25 Sep 2026) is headlined with the words 'Will Kill Us All' and paraphrases Kelly as saying AI could become a threat to humanity; I found no source attributing those headline words to him, so they are left out. ABC15 (16-17 Sep 2026) asked him about a poll on AI destroying humanity; his quoted answers ('We have to be able to mitigate for bad outcomes before they actually happen') do not name a catastrophic risk and were left out as level D, as were his many remarks on jobs, data centers, seniors, military use and competition with China. 23 September 2026 China letter: the only coverage I could open (NBC Montana syndication of a Politico report) names Van Hollen as lead and no other signers; no release about it appears in the Kelly press release sitemap, which suggests but does not prove he did not sign. The 3 Aug 2026 letter date comes from the letter PDF; the press release is dated 4 Aug 2026. News sweep of 9 to 15 December 2026 (run 15 December 2026): 1 statement and 0 record items added. News sweep of 15 to 21 December 2026 (run 21 December 2026): 1 statement and 1 record item added."
 }

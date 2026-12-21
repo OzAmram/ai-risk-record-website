@@ -71,6 +71,23 @@
         "boundary"
       ],
       "reason": "Welch says in his own words that he shares the alarm over AI researchers' warnings but does not name a catastrophic harm himself; the words 'catastrophic risk' appear only in the release's narration."
+    },
+    {
+      "date": "2026-12-16",
+      "venue": "Letter to OpenAI's Sam Altman and Greg Brockman (with Sen. Bennet)",
+      "quote": "Grant regulators the power to pause public release for any models that could pose catastrophic risks without necessary safeguards",
+      "context": "Letter urging OpenAI leaders to back the Welch-Bennet AI Regulator Act after they called for a new federal AI agency.",
+      "source_label": "Senator Welch press release with full letter text, 16 Dec 2026",
+      "url": "https://www.welch.senate.gov/welch-bennet-urge-openai-leadership-to-support-their-landmark-bill-to-create-a-new-agency-regulating-big-tech/",
+      "level": "B",
+      "flags": [
+        "cosigned_letter",
+        "bill_or_action",
+        "boundary"
+      ],
+      "reason": "The signed letter says frontier models could pose catastrophic risks, though it names no specific catastrophe (the concrete threats it lists are cyberattacks and deepfakes), so B/C boundary.",
+      "read_at_source": true,
+      "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week5/dl_senate/welch_openai.html"
     }
   ],
   "positions": {
@@ -124,9 +141,14 @@
       "Announced, with Sen. Bennet, the AI Regulator Act proposal: a new federal agency with pre-certification of frontier AI models, power to pause public release of models with potential for catastrophic risk for up to six months, and penalties of up to 15% of a firm's prior-year global revenue.",
       "Sen. Welch press release, 2026-09-23",
       "https://www.welch.senate.gov/welch-bennet-release-proposal-to-establish-new-federal-agency-to-prevent-catastrophic-ai-risk-regulate-big-tech/"
+    ],
+    [
+      "On 16 December 2026 Welch and Bennet wrote to OpenAI's Sam Altman and Greg Brockman urging them to support the AI Regulator Act, which would create a commission able to require pre-certification of frontier models and pause the public release of models that could pose catastrophic risks.",
+      "Senator Welch press release, 16 Dec 2026",
+      "https://www.welch.senate.gov/welch-bennet-urge-openai-leadership-to-support-their-landmark-bill-to-create-a-new-agency-regulating-big-tech/"
     ]
   ],
   "suggested_grade": "A",
   "grade_reason": "Welch signed the 23 September 2026 letter, which says frontier AI development could enable activities that threaten 'humanity writ large' and that 'the stakes are existential'. The grade rests on that co-signed letter; his strongest statement in his own words (being 'right there with' Americans alarmed by AI researchers' warnings) is level C.",
-  "notes": "Six web searches ran, all successfully; no search was refused. Both statement pages were downloaded and each quote was checked by script to be an exact continuous passage of the page text (the Welch quote contains a curly apostrophe as on the page). All A and B evidence is from one co-signed letter; a reviewer may prefer to weigh his own-words statement (C) more heavily. Ban Artificial Superintelligence Act (Sanders and Casar, September 2026): no source found showing Welch as a co-sponsor; I did not check the congress.gov co-sponsor list directly. Not included as statements, because they are about topics outside the rubric's scope (level D) or predate 2025: joining a bill to block President Trump's executive order on state AI rules (press release 2026-01-07, seen in search results only, not opened), the TRAIN Act and NO FAKES Act on artists and copyright, AI chatbot letters on children's safety (2025-04-03), data center cost bills, the AWARE Act on AI in defense systems (2024), and the Trustworthy by Design AI Act (2024-12-23). A search summary mentioned an April 2025 letter with Sen. Rounds asking AI companies about safety practices; I could not find or open that page, so it is unverified and left out. A Vermont Public interview of 2025-01-06 ('Sen. Peter Welch wants to better regulate generative AI') appeared in results but was not opened. The Welch office tag page for artificial intelligence (pages 1 to 3 opened) showed no other releases on catastrophic risk."
+  "notes": "Six web searches ran, all successfully; no search was refused. Both statement pages were downloaded and each quote was checked by script to be an exact continuous passage of the page text (the Welch quote contains a curly apostrophe as on the page). All A and B evidence is from one co-signed letter; a reviewer may prefer to weigh his own-words statement (C) more heavily. Ban Artificial Superintelligence Act (Sanders and Casar, September 2026): no source found showing Welch as a co-sponsor; I did not check the congress.gov co-sponsor list directly. Not included as statements, because they are about topics outside the rubric's scope (level D) or predate 2025: joining a bill to block President Trump's executive order on state AI rules (press release 2026-01-07, seen in search results only, not opened), the TRAIN Act and NO FAKES Act on artists and copyright, AI chatbot letters on children's safety (2025-04-03), data center cost bills, the AWARE Act on AI in defense systems (2024), and the Trustworthy by Design AI Act (2024-12-23). A search summary mentioned an April 2025 letter with Sen. Rounds asking AI companies about safety practices; I could not find or open that page, so it is unverified and left out. A Vermont Public interview of 2025-01-06 ('Sen. Peter Welch wants to better regulate generative AI') appeared in results but was not opened. The Welch office tag page for artificial intelligence (pages 1 to 3 opened) showed no other releases on catastrophic risk. News sweep of 15 to 21 December 2026 (run 21 December 2026): 1 statement and 1 record item added."
 }

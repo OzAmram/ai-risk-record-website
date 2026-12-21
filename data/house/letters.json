@@ -968,5 +968,300 @@
     "signer_count_stated": 29,
     "signer_count_found": 29,
     "notes": "The letter PDF (linked from the press release through a urldefense/Mailchimp redirect to democrats-foreignaffairs.house.gov) returned HTTP 403 \"Access Forbidden\" to an automated download, so the full letter text, its exact date and its signature pages were NOT checked; quotes come from the excerpt in the press release, the date is the press-release date, and signers come from the press-release list. In the readable text the ask is a safety dialogue (standards and red lines, crisis channel, proliferation, researcher exchanges); nothing in it asks for pacing or pausing AI development, but the full letter was not read. Eleanor Holmes Norton is a non-voting delegate (bioguide empty)."
+  },
+  {
+    "id": "2026-12-15-jeffries-joint-select-committee",
+    "date": "2026-12-15",
+    "addressed_to": "Speaker-designate Hakeem Jeffries",
+    "led_by": [
+      "Chrissy Houlahan",
+      "Christopher R. Deluzio",
+      "Manny Rutinel"
+    ],
+    "summary": "The letter asks Speaker-designate Jeffries to support creating a Joint Select Committee on Artificial Intelligence, with members from both chambers and both parties and the power to write legislation, at the start of the 120th Congress. It says the public expects immediate action on AI safety and compares the proposal to the Joint Committee on Atomic Energy created after World War II.",
+    "url": "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5281",
+    "pdf_url": "https://houlahan.house.gov/UploadedFiles/Joint_Select_Committee_on_AI_Letter.pdf",
+    "quotes": [
+      {
+        "text": "A bicameral, bipartisan committee with the authority to create legislation related to a dangerous new technology is not a new idea.",
+        "source_url": "https://houlahan.house.gov/UploadedFiles/Joint_Select_Committee_on_AI_Letter.pdf",
+        "note": "Signed PDF, downloaded and read by the assistant on 21 December 2026."
+      },
+      {
+        "text": "We heard clearly from the American public that they expect Congress to take real and immediate action to deal with AI safety.",
+        "source_url": "https://houlahan.house.gov/UploadedFiles/Joint_Select_Committee_on_AI_Letter.pdf",
+        "note": "Signed PDF."
+      }
+    ],
+    "signers": [
+      {
+        "name": "Chrissy Houlahan",
+        "bioguide": "H001085"
+      },
+      {
+        "name": "Christopher R. Deluzio",
+        "bioguide": "D000530"
+      },
+      {
+        "name": "Yassamin Ansari",
+        "bioguide": "A000381"
+      },
+      {
+        "name": "Wesley Bell",
+        "bioguide": "B001324"
+      },
+      {
+        "name": "Janelle S. Bynum",
+        "bioguide": "B001326"
+      },
+      {
+        "name": "Salud O. Carbajal",
+        "bioguide": "C001112"
+      },
+      {
+        "name": "André Carson",
+        "bioguide": "C001072"
+      },
+      {
+        "name": "Gilbert Ray Cisneros, Jr.",
+        "bioguide": "C001123"
+      },
+      {
+        "name": "J. Luis Correa",
+        "bioguide": "C001110"
+      },
+      {
+        "name": "Donald G. Davis",
+        "bioguide": "D000230"
+      },
+      {
+        "name": "Adelita S. Grijalva",
+        "bioguide": "G000606"
+      },
+      {
+        "name": "Pablo José Hernández",
+        "bioguide": ""
+      },
+      {
+        "name": "James A. Himes",
+        "bioguide": "H001047"
+      },
+      {
+        "name": "Val T. Hoyle",
+        "bioguide": "H001094"
+      },
+      {
+        "name": "Jay Obernolte",
+        "bioguide": "O000019"
+      },
+      {
+        "name": "Emily Randall",
+        "bioguide": "R000621"
+      },
+      {
+        "name": "Patrick Ryan",
+        "bioguide": "R000579"
+      },
+      {
+        "name": "Brad Sherman",
+        "bioguide": "S000344"
+      },
+      {
+        "name": "Derek Tran",
+        "bioguide": "T000491"
+      },
+      {
+        "name": "Norma J. Torres",
+        "bioguide": "T000474"
+      },
+      {
+        "name": "Eugene Simon Vindman",
+        "bioguide": "V000138"
+      },
+      {
+        "name": "Manny Rutinel",
+        "bioguide": "ELECT-CO-08-RUTINEL"
+      },
+      {
+        "name": "Jamie Ager",
+        "bioguide": "ELECT-NC-11-AGER"
+      },
+      {
+        "name": "Teresa Benitez-Thompson",
+        "bioguide": "ELECT-NV-02-BENITEZTHOMPSON"
+      },
+      {
+        "name": "Mitchell Berman",
+        "bioguide": "ELECT-WI-01-BERMAN"
+      },
+      {
+        "name": "Daniel Biss",
+        "bioguide": "ELECT-IL-09-BISS"
+      },
+      {
+        "name": "Christina Bohannan",
+        "bioguide": "ELECT-IA-01-BOHANNAN"
+      },
+      {
+        "name": "Victoria Broderick",
+        "bioguide": "ELECT-TN-04-BRODERICK"
+      },
+      {
+        "name": "Bob Brooks",
+        "bioguide": "ELECT-PA-07-BROOKS"
+      },
+      {
+        "name": "Jasmine Clark",
+        "bioguide": "ELECT-GA-13-CLARK"
+      },
+      {
+        "name": "Paige Cognetti",
+        "bioguide": "ELECT-PA-08-COGNETTI"
+      },
+      {
+        "name": "Rebecca Cooke",
+        "bioguide": "ELECT-WI-03-COOKE"
+      },
+      {
+        "name": "Zach Dembo",
+        "bioguide": "ELECT-KY-06-DEMBO"
+      },
+      {
+        "name": "J.D. Ford",
+        "bioguide": "ELECT-IN-05-FORD"
+      },
+      {
+        "name": "Sam Forstag",
+        "bioguide": "ELECT-MT-01-FORSTAG"
+      },
+      {
+        "name": "Patty Garcia",
+        "bioguide": "ELECT-IL-04-GARCIA"
+      },
+      {
+        "name": "Bob Harvie",
+        "bioguide": "ELECT-PA-01-HARVIE"
+      },
+      {
+        "name": "Frederick D. Haynes III",
+        "bioguide": "ELECT-TX-30-HAYNES"
+      },
+      {
+        "name": "Christina Hines",
+        "bioguide": "ELECT-MI-10-HINES"
+      },
+      {
+        "name": "Lindsay James",
+        "bioguide": "ELECT-IA-02-JAMES"
+      },
+      {
+        "name": "Cyril Jefferson",
+        "bioguide": "ELECT-NC-06-JEFFERSON"
+      },
+      {
+        "name": "Jake Johnson",
+        "bioguide": "ELECT-MN-01-JOHNSON"
+      },
+      {
+        "name": "Jessica Killin",
+        "bioguide": "ELECT-CO-05-KILLIN"
+      },
+      {
+        "name": "Kristina Knickerbocker",
+        "bioguide": "ELECT-OH-10-KNICKERBOCKER"
+      },
+      {
+        "name": "Dan Koh",
+        "bioguide": "ELECT-MA-06-KOH"
+      },
+      {
+        "name": "Nancy Lacore",
+        "bioguide": "ELECT-SC-01-LACORE"
+      },
+      {
+        "name": "Brad Lander",
+        "bioguide": "ELECT-NY-10-LANDER"
+      },
+      {
+        "name": "Eileen Laubacher",
+        "bioguide": "ELECT-CO-04-LAUBACHER"
+      },
+      {
+        "name": "Will Lawrence",
+        "bioguide": "ELECT-MI-07-LAWRENCE"
+      },
+      {
+        "name": "Don Leonard",
+        "bioguide": "ELECT-OH-15-LEONARD"
+      },
+      {
+        "name": "Elaine Luria",
+        "bioguide": "ELECT-VA-02-LURIA"
+      },
+      {
+        "name": "Ben McAdams",
+        "bioguide": "ELECT-UT-01-MCADAMS"
+      },
+      {
+        "name": "Mike McGuire",
+        "bioguide": "ELECT-CA-01-MCGUIRE"
+      },
+      {
+        "name": "Richard Ojeda",
+        "bioguide": "ELECT-NC-09-OJEDA"
+      },
+      {
+        "name": "Katy Padilla Stout",
+        "bioguide": "ELECT-TX-23-STOUT"
+      },
+      {
+        "name": "Brian Poindexter",
+        "bioguide": "ELECT-OH-07-POINDEXTER"
+      },
+      {
+        "name": "Janelle Sarauw",
+        "bioguide": ""
+      },
+      {
+        "name": "Amish Shah",
+        "bioguide": "ELECT-AZ-01-SHAH"
+      },
+      {
+        "name": "Stefany Shaheen",
+        "bioguide": "ELECT-NH-01-SHAHEEN"
+      },
+      {
+        "name": "Hilda Solis",
+        "bioguide": "ELECT-CA-38-SOLIS"
+      },
+      {
+        "name": "Shannon Taylor",
+        "bioguide": "ELECT-VA-01-TAYLOR"
+      },
+      {
+        "name": "Randy Villegas",
+        "bioguide": "ELECT-CA-22-VILLEGAS"
+      },
+      {
+        "name": "Fred Wellman",
+        "bioguide": "ELECT-MO-02-WELLMAN"
+      },
+      {
+        "name": "Robert White",
+        "bioguide": ""
+      },
+      {
+        "name": "Scott Wiener",
+        "bioguide": "ELECT-CA-11-WIENER"
+      },
+      {
+        "name": "LaKesha Womack",
+        "bioguide": "ELECT-NC-14-WOMACK"
+      }
+    ],
+    "signer_source": "Rep. Houlahan press release of 15 December 2026, which lists 21 members and 45 members-elect; matched to the roster by state and district.",
+    "signer_count_stated": 66,
+    "signer_count_found": 66,
+    "notes": "Three signers are delegates or a resident commissioner (Pablo José Hernández, Janelle Sarauw, Robert White) and have no record on the site."
   }
 ]

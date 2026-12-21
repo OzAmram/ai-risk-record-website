@@ -52,6 +52,22 @@
         "bill_or_action"
       ],
       "reason": "About electricity bills and environmental effects of AI data centers, which the rubric places at D."
+    },
+    {
+      "date": "2026-12-16",
+      "venue": "Press release statement (AI Safety Commission Act introduction)",
+      "quote": "The promise of AI is immense but today, the risks of AI are far outweighing the benefits it provides to all Americans",
+      "context": "Menendez introduced the AI Safety Commission Act on 15 Dec 2026 (release dated 16 Dec), an independent five-member federal AI regulator whose powers include shutting down powerful models that pose severe risks to public safety. The release cites rogue AI agents hacking and AI-powered cyberattacks.",
+      "source_label": "Rep. Menendez press release, 16 Dec 2026: Independent AI Safety Commission",
+      "url": "https://menendez.house.gov/media/press-releases/congressman-rob-menendez-introduces-legislation-to-create-first-of-its-kind-independent-ai-safety-commission",
+      "level": "C",
+      "flags": [
+        "bill_or_action",
+        "boundary"
+      ],
+      "reason": "Says AI risks outweigh benefits and calls for action \"before it's too late\": serious risk in general terms. The harms the release names are mainly hacking and cyberattacks (D by ruling), so this is a boundary with D.",
+      "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week5/dl_house/menendez_aisc.html",
+      "read_at_source": true
     }
   ],
   "positions": {
@@ -91,9 +107,14 @@
       "His Load Forecasting Enhancement Act (with Rep. Balderson), on grid planning amid demand growth from AI data centers, passed the House.",
       "Menendez House press release, 2026-09-16",
       "https://menendez.house.gov/media/press-releases/menendez-legislation-to-strengthen-electric-grid-planning-amid-rapidly-growing-energy-demand-passes-the-house"
+    ],
+    [
+      "15 Dec 2026: introduced the AI Safety Commission Act, creating an independent five-member federal commission with authority over AI safety, testing and transparency, including shutting down powerful models that pose severe risks to public safety.",
+      "Rep. Menendez press release, 16 Dec 2026",
+      "https://menendez.house.gov/media/press-releases/congressman-rob-menendez-introduces-legislation-to-create-first-of-its-kind-independent-ai-safety-commission"
     ]
   ],
   "suggested_grade": "D",
   "grade_reason": "In 2026 he spoke repeatedly about AI, but only about AI-driven cyberattacks, AI as a security tool and AI data center electricity costs, all level D. No statement acknowledging catastrophic AI risk was found in seven web searches or on his official site.",
-  "notes": "All seven web searches ran (the six required plus one on the Ban Artificial Superintelligence Act). None returned any statement by Rep. Rob Menendez on superintelligence, extinction or existential risk, AI safety, a pause, slowdown or moratorium, or an agreement with China on AI. Ban Artificial Superintelligence Act (H.R. 10538, introduced 23-24 September 2026 by Rep. Casar): no source seen names Menendez as a co-sponsor; Forkast names only Rep. Ocasio-Cortez among ten House Democratic co-sponsors, and the congress.gov co-sponsor page returned 403 Forbidden, so his co-sponsorship could not be ruled out completely. The site-restricted search also returned two WRNJ Radio items about Menendez questioning hearing witnesses on AI (consumer impacts; AI in health outcomes for underserved populations); both links returned 404 Not Found, their dates could not be checked, and nothing from them is quoted. From the earlier attempt (kept): the official site's press release listing pages 1 to 12 (12 Nov 2026 back to Nov 2023) were scanned and the four AI-related releases opened; quotes were copied from the page text. The site's own search page returned 403 Forbidden. The many-signer August and September 2026 House letters were not searched, per instructions. This is Rep. Rob Menendez (NJ-08), not his father, former Senator Bob Menendez; all quotes come from menendez.house.gov releases naming Congressman Rob Menendez (NJ-08)."
+  "notes": "All seven web searches ran (the six required plus one on the Ban Artificial Superintelligence Act). None returned any statement by Rep. Rob Menendez on superintelligence, extinction or existential risk, AI safety, a pause, slowdown or moratorium, or an agreement with China on AI. Ban Artificial Superintelligence Act (H.R. 10538, introduced 23-24 September 2026 by Rep. Casar): no source seen names Menendez as a co-sponsor; Forkast names only Rep. Ocasio-Cortez among ten House Democratic co-sponsors, and the congress.gov co-sponsor page returned 403 Forbidden, so his co-sponsorship could not be ruled out completely. The site-restricted search also returned two WRNJ Radio items about Menendez questioning hearing witnesses on AI (consumer impacts; AI in health outcomes for underserved populations); both links returned 404 Not Found, their dates could not be checked, and nothing from them is quoted. From the earlier attempt (kept): the official site's press release listing pages 1 to 12 (12 Nov 2026 back to Nov 2023) were scanned and the four AI-related releases opened; quotes were copied from the page text. The site's own search page returned 403 Forbidden. The many-signer August and September 2026 House letters were not searched, per instructions. This is Rep. Rob Menendez (NJ-08), not his father, former Senator Bob Menendez; all quotes come from menendez.house.gov releases naming Congressman Rob Menendez (NJ-08). News sweep of 15 to 21 December 2026 (run 21 December 2026): 1 statement and 1 record item added."
 }

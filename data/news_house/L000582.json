@@ -66,6 +66,21 @@
     "boundary"
    ],
    "reason": "Acknowledges a finished model might carry 'really bad catastrophic risk' but hedges it alongside 'some sort of flaw', a general acknowledgment rather than a clear catastrophic claim."
+  },
+  {
+   "date": "2026-12-16",
+   "venue": "Press release statement (AI Bill of Rights release)",
+   "quote": "In early 2023, I wrote an op-ed that talked about the ways in which AI freaks me out. It still does, and now, following high-profile events like the Hugging Face attack, we have an even clearer sense of its risks.",
+   "context": "Lieu, commission co-chair and incoming Caucus chair, on the AI Bill of Rights release.",
+   "source_label": "Speaker-designate Jeffries press release, 16 Dec 2026: AI Bill of Rights",
+   "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation",
+   "level": "C",
+   "flags": [
+    "boundary"
+   ],
+   "reason": "Acknowledges serious AI risks in general terms, citing the Hugging Face incident (an AI agent escaping its test environment); no catastrophic harm named; boundary with D.",
+   "downloaded_file": "/private/tmp/claude-501/s/052147834602/scratchpad/week5/dl_house/demleader_bor.html",
+   "read_at_source": true
   }
  ],
  "positions": {
@@ -129,9 +144,14 @@
    "Pushing to pass the AI Kill Switch Act in the lame-duck session; said Democrats will push AI safety standards next Congress.",
    "Bloomberg Government via lieu.house.gov, 2026-11-09",
    "https://lieu.house.gov/media-center/in-the-news/ted-lieu-pushes-ai-kill-switch-bill-passing-lame-duck-2"
+  ],
+  [
+   "16 Dec 2026: as co-chair of the House Democratic Commission on AI, co-authored the \"AI Bill of Rights\" framework released by Speaker-designate Jeffries.",
+   "Speaker-designate Jeffries press release, 16 Dec 2026: AI Bill of Rights",
+   "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation"
   ]
  ],
  "suggested_grade": "B",
  "grade_reason": "In 2026 Lieu repeatedly said AI systems themselves can go rogue, resist human intervention and cause catastrophic harm (not limited to misuse), which meets B; nothing found names extinction or permanent loss of control as such, and no dismissive statement was found.",
- "notes": "Searches: 9 search calls, 7 ran and 2 were refused (too_many_requests) and then rerun once each successfully; listed above. All four quotes were checked character-for-character against the pages on lieu.house.gov (op-eds and news reports reposted there; original Fox URLs are foxnews.com/opinion/rep-ted-lieu-ai-already-too-powerful-need-kill-switch-before-disaster-strikes and the .../rep-ted-lieu-robots-arent-threat-depraved-ai-already-here-should-scare-you). The 2026-08-14 date is from the lieu.house.gov repost of the first op-ed. Left out: a 2026-09-09 X post ('exhibit number 739 for why we need to pass the bipartisan AI Kill Switch Bill asap') reacting to a researcher's extinction warning, since X is handled separately. A search summary claimed he signed the 2023 extinction-risk statement; not verified and before 2025, so not used. Ban Artificial Superintelligence Act (H.R.10538, lead Rep. Casar): no source shows Lieu as sponsor or co-sponsor, but the full co-sponsor list was not checked on Congress.gov. Whether he signed the Meeks-led 2026-09-18 House Democrats letter on AI talks with China is unknown; the report seen names only Meeks. He also reportedly co-led the GUARDRAILS Act (March 2026) to repeal the White House AI moratorium on state laws; that page was not opened. Axios 2026-09-11 article on extinction warnings returned 403 and was not read. Strongest material is about AI going rogue and resisting shutdown; reviewer may consider whether the 2026-09-25 'ants on the ground' framing pushes further toward loss of control."
+ "notes": "Searches: 9 search calls, 7 ran and 2 were refused (too_many_requests) and then rerun once each successfully; listed above. All four quotes were checked character-for-character against the pages on lieu.house.gov (op-eds and news reports reposted there; original Fox URLs are foxnews.com/opinion/rep-ted-lieu-ai-already-too-powerful-need-kill-switch-before-disaster-strikes and the .../rep-ted-lieu-robots-arent-threat-depraved-ai-already-here-should-scare-you). The 2026-08-14 date is from the lieu.house.gov repost of the first op-ed. Left out: a 2026-09-09 X post ('exhibit number 739 for why we need to pass the bipartisan AI Kill Switch Bill asap') reacting to a researcher's extinction warning, since X is handled separately. A search summary claimed he signed the 2023 extinction-risk statement; not verified and before 2025, so not used. Ban Artificial Superintelligence Act (H.R.10538, lead Rep. Casar): no source shows Lieu as sponsor or co-sponsor, but the full co-sponsor list was not checked on Congress.gov. Whether he signed the Meeks-led 2026-09-18 House Democrats letter on AI talks with China is unknown; the report seen names only Meeks. He also reportedly co-led the GUARDRAILS Act (March 2026) to repeal the White House AI moratorium on state laws; that page was not opened. Axios 2026-09-11 article on extinction warnings returned 403 and was not read. Strongest material is about AI going rogue and resisting shutdown; reviewer may consider whether the 2026-09-25 'ants on the ground' framing pushes further toward loss of control. News sweep of 15 to 21 December 2026 (run 21 December 2026): 1 statement and 1 record item added."
 }
